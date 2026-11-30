@@ -14,7 +14,7 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: { absolute: '手机使用问题 FAQ｜账单、信号、eSIM 与家庭账户｜Oceanver' },
+  title: { absolute: '手机使用问题 FAQ｜账单、信号、eSIM 与家庭账户｜美国鸿达电讯' },
   description:
     '本页承接使用中的账单、信号、SIM/eSIM、抵扣与家庭账户问题。先找到问题类型，再进入具体排查页面；准备购买或开通时进入办理指南办理 FAQ。',
   alternates: { canonical: 'https://oceanver.com/cellphone/faq' },
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     description:
       '从账单、信号、eSIM、转号、设备分期、家庭多线和国际使用等问题继续查，再决定是否需要比较方案或人工核实。',
     url: 'https://oceanver.com/cellphone/faq',
-    siteName: 'Oceanver',
+    siteName: '美国鸿达电讯',
     locale: 'zh_CN',
     type: 'website',
   },
