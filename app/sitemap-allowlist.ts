@@ -7,6 +7,9 @@ export const SITEMAP_ALLOWLIST = [
   '/internet/diagnosis',
   '/internet/price-hike',
   '/internet/spectrum/price-increase',
+  '/internet/att-fiber/price-increase',
+  '/internet/frontier/price-increase',
+  '/internet/xfinity/faq',
   '/cellphone/price-hike',
 ] as const;
 

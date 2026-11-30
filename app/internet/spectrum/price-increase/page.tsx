@@ -161,7 +161,8 @@ export default function SpectrumPriceIncreasePage() {
           <div className="mt-4 grid grid-cols-2 gap-3"><a href="tel:+15108496191" className="rounded-xl bg-[#164B78] p-3 text-center font-bold text-white">电话咨询</a><Link href="/contact#wechat-qr" className="inline-block rounded-xl bg-[#07A650] px-4 py-3 text-center font-bold text-white">微信在线咨询</Link></div>
         </section>
         <p className="mt-2 text-sm text-[#526170]">最后更新：2026 年 11 月 29 日（美西时间）。原政策资料核查：2026 年 11 月 3 日。</p>
-      </article>
+      <Link href="/internet/diagnosis#return-spectrum" className="mt-4 block rounded-xl border border-[#D5E5EC] bg-white p-4 font-bold text-[#164B78]">查看Spectrum设备退还教程 →</Link>
+</article>
     </main>
   )
 }
