@@ -18,7 +18,7 @@ export default function SiteHeader() {
     <header className="sticky top-0 z-50 w-full border-b border-[#D5E5EC] bg-white/95 backdrop-blur">
       <div className="mx-auto flex h-14 max-w-7xl items-center gap-3 px-3 sm:h-16 sm:px-5">
         <Link href="/" aria-label="返回首页" className="shrink-0">
-          <span className="text-lg font-black tracking-tight text-[#202D3A]">Oceanver</span>
+          <span className="text-lg font-black tracking-tight text-[#202D3A]">美国鸿达电讯</span>
         </Link>
         <nav aria-label="全站主导航" className="min-w-0 flex-1 overflow-x-auto overscroll-x-contain whitespace-nowrap [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
           <div className="flex w-max min-w-full items-center justify-end gap-1 sm:gap-2">
