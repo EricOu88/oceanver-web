@@ -86,9 +86,9 @@ export default function FrontierPriceIncreasePage() {
               <p className="mt-3 text-sm leading-7">沟通模板不代表可以保证获得优惠或恢复原价。</p>
             </div>
             <div className="rounded-2xl border border-[#D8E2EA] bg-white p-5">
-              <h3 className="text-xl font-bold">联系Oceanver，获取中文账单核对协助</h3>
+              <h3 className="text-xl font-bold">方式二：联系鸿达电讯中文客服</h3>
               <p className="mt-3 leading-7">如果不方便用英文核对收费，可以联系鸿达电讯中文客服，协助整理费用变化、准备向 Frontier 询问的问题，并比较可行的套餐调整和换网成本。鸿达电讯不代表 Frontier 官方账单部门，具体优惠、账户变更和退款均由 Frontier 决定。</p>
-              <p className="mt-3 leading-7">鸿达电讯中文咨询：<a href="tel:+15108496191" className="font-bold text-[#164B78] underline">510-849-6191</a></p>
+              <p className="mt-3 leading-7">鸿达电讯中文咨询专线：<a href="tel:+15108496191" className="font-bold text-[#164B78] underline">510-849-6191</a></p>
               <p className="mt-3 text-sm leading-7">首次咨询只需要脱敏后的收费项目；请勿发送密码、验证码、完整账户号码、银行卡资料或未遮盖个人信息的账单。如需查覆盖，再通过私密渠道提供必要地址。</p>
               <Link href="/contact#wechat-qr" className="mt-3 inline-block rounded-xl bg-[#07A650] px-4 py-3 text-center font-bold text-white">微信在线咨询</Link>
             </div>
