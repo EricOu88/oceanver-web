@@ -58,8 +58,8 @@ export default function BillOptimizationClient() {
             <Link href="/contact" className="underline">中文人工核对 →</Link>
           </div>
         </section>
-<Link href="/internet/diagnosis#return-earthlink" className="mt-4 block rounded-xl border border-[#D5E5EC] bg-white p-4 font-bold text-[#164B78]">查看EarthLink设备退还教程 →</Link>
-<Link href="/internet/diagnosis#return-ziply" className="mt-4 block rounded-xl border border-[#D5E5EC] bg-white p-4 font-bold text-[#164B78]">查看Ziply Fiber设备退还教程 →</Link>
+
+
         <p className="mt-5 text-center text-xs text-[#526170]">最后更新：2026 年 11 月 12 日（美西时间）｜价格、优惠和收费资格以运营商当前账单与官方政策为准。</p>
       </div>
     </main>
