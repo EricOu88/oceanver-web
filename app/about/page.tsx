@@ -4,9 +4,9 @@ import { getCanonicalUrl } from '@/lib/seo-utils';
 import CommunityDiscussionByPath from '@/app/components/community/CommunityDiscussionByPath';
 
 export const metadata: Metadata = {
-  title: '关于 Oceanver｜美国手机与宽带问题判断',
+  title: '关于 美国鸿达电讯｜美国手机与宽带问题判断',
   description:
-    'Oceanver 是面向中文用户的通信问题判断网站，帮助中文用户理解通信账单变化、网络和账户问题，以及调整服务前需要核实的条件。',
+    '美国鸿达电讯 是面向中文用户的通信问题判断网站，帮助中文用户理解通信账单变化、网络和账户问题，以及调整服务前需要核实的条件。',
   alternates: { canonical: getCanonicalUrl('/about') },
 };
 
@@ -14,7 +14,7 @@ const AboutSchema = () => {
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'AboutPage',
-    name: '关于 Oceanver｜美国手机与宽带问题判断',
+    name: '关于 美国鸿达电讯｜美国手机与宽带问题判断',
     about: { '@id': 'https://oceanver.com/#organization' },
   };
 
@@ -37,15 +37,15 @@ export default function AboutPage() {
           </Link>
 
           <h1 className="mt-8 text-3xl font-black md:text-4xl">
-            关于 Oceanver
+            关于 美国鸿达电讯
           </h1>
 
           <p className="mt-3 text-sm text-[#526170]">页面更新：2026年10月26日</p>
 
           <div className="mt-8 space-y-6 leading-8 text-[#526170]">
-            <p>Oceanver 是一个面向中文用户的美国手机与宽带问题判断网站。我们帮助你查清账单为什么变化、网络或号码问题应该先检查什么，以及更换套餐、设备或运营商前，需要算清哪些成本、核实哪些条件。</p>
+            <p>美国鸿达电讯 是一个面向中文用户的美国手机与宽带问题判断网站。我们帮助你查清账单为什么变化、网络或号码问题应该先检查什么，以及更换套餐、设备或运营商前，需要算清哪些成本、核实哪些条件。</p>
             <p>我们关注问题在哪里、是否需要改变，以及改变是否值得。</p>
-            <p>Oceanver 由 Bay Media Star Inc. 运营，是以问题解释与诊断为主的信息网站，不是独立注册的通信运营商，也不是 AT&T、Xfinity 等运营商的官方网站。具体服务与咨询请以实际提供方为准。</p>
+            <p>美国鸿达电讯 由 Bay Media Star Inc. 运营，是以问题解释与诊断为主的信息网站，不是独立注册的通信运营商，也不是 AT&T、Xfinity 等运营商的官方网站。具体服务与咨询请以实际提供方为准。</p>
           </div>
 
           <section className="mt-8 space-y-5 leading-8 text-[#526170]" aria-labelledby="questions-title">

@@ -6,10 +6,10 @@ const title = 'Spectrum 涨价怎么办？宽带账单涨价原因、Retention �
 const description = 'Spectrum 宽带账单突然变贵？先核对涨价原因，再选择联系 Spectrum 英文客服或中文客服，调整服务、核查设备收费，并建立每年账单检查习惯。'
 
 export const metadata: Metadata = {
-  title: { absolute: title + '｜Oceanver' },
+  title: { absolute: title + '｜美国鸿达电讯' },
   description,
   alternates: { canonical: url },
-  openGraph: { title, description, url, siteName: 'Oceanver', locale: 'zh_CN', type: 'article' },
+  openGraph: { title, description, url, siteName: '美国鸿达电讯', locale: 'zh_CN', type: 'article' },
 }
 
 const sections = [
@@ -29,8 +29,8 @@ export default function SpectrumPriceIncreasePage() {
     inLanguage: 'zh-CN',
     mainEntityOfPage: url,
     dateModified: '2026-11-29',
-    author: { '@type': 'Organization', name: 'Oceanver' },
-    publisher: { '@type': 'Organization', name: 'Oceanver' },
+    author: { '@type': 'Organization', name: '美国鸿达电讯' },
+    publisher: { '@type': 'Organization', name: '美国鸿达电讯' },
   }
 
   return (
@@ -41,7 +41,7 @@ export default function SpectrumPriceIncreasePage() {
           <Link href="/internet/spectrum" className="font-semibold text-[#164B78] underline">← Spectrum 问题首页</Link>
           <Link href="/internet/price-hike" className="font-semibold text-[#164B78] underline">其他宽带涨价问题</Link>
         </nav>
-        <p className="text-sm font-bold text-[#2786A5]">Oceanver · Spectrum 现有用户账单指南</p>
+        <p className="text-sm font-bold text-[#2786A5]">美国鸿达电讯 · Spectrum 现有用户账单指南</p>
         <h1 className="mt-3 text-3xl font-black leading-tight md:text-4xl">{title}</h1>
         <p className="mt-4 text-sm text-[#526170]">资料核查：2026 年 11 月 3 日 · 适用于美国 Spectrum 已有宽带用户</p>
         <p className="mt-5 text-lg leading-8">

@@ -17,7 +17,7 @@ import {
 import { internetFAQData } from './data'
 
 export const metadata: Metadata = {
-  title: { absolute: '宽带使用问题 FAQ｜账单、Wi-Fi、断网与设备｜Oceanver' },
+  title: { absolute: '宽带使用问题 FAQ｜账单、Wi-Fi、断网与设备｜美国鸿达电讯' },
   description:
     '本页优先承接已经使用宽带后的收费、断网、Wi-Fi 与设备异常，也保留安装失败及迁移问题的排查入口。首次申请与地址选择转到办理指南办理 FAQ。',
   keywords: [
@@ -36,11 +36,11 @@ export const metadata: Metadata = {
     canonical: 'https://oceanver.com/internet/faq',
   },
   openGraph: {
-    title: '宽带使用问题 FAQ｜账单、Wi-Fi、断网与设备｜Oceanver',
+    title: '宽带使用问题 FAQ｜账单、Wi-Fi、断网与设备｜美国鸿达电讯',
     description:
       '整理美国家庭宽带账单涨价、Wi-Fi 慢、断网、Modem、安装、地址、搬家和换网等常见问题。',
     url: 'https://oceanver.com/internet/faq',
-    siteName: 'Oceanver',
+    siteName: '美国鸿达电讯',
     locale: 'zh_CN',
     type: 'website',
   },

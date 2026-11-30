@@ -9,15 +9,15 @@ import {
 const pageUrl = 'https://oceanver.com/cellphone/price-hike';
 
 export const metadata: Metadata = {
-  title: { absolute: '美国手机账单为什么涨价？优惠到期、AutoPay 与设备费用排查｜Oceanver' },
+  title: { absolute: '美国手机账单为什么涨价？优惠到期、AutoPay 与设备费用排查｜美国鸿达电讯' },
   description:
     '美国手机账单突然变贵？逐项核对优惠到期、套餐月费、AutoPay、税费、附加服务、设备分期与 Bill Credit。可按步骤自查，也可直接联系中文客服协助核对；具体收费以当前账户及运营商规则为准。',
   alternates: { canonical: pageUrl },
   openGraph: {
-    title: '美国手机账单为什么涨价？优惠到期、AutoPay 与设备费用排查｜Oceanver',
+    title: '美国手机账单为什么涨价？优惠到期、AutoPay 与设备费用排查｜美国鸿达电讯',
     description: '美国手机账单突然变贵？逐项核对优惠到期、套餐月费、AutoPay、税费、附加服务、设备分期与 Bill Credit。可按步骤自查，也可直接联系中文客服协助核对；具体收费以当前账户及运营商规则为准。',
     url: pageUrl,
-    siteName: 'Oceanver',
+    siteName: '美国鸿达电讯',
     locale: 'zh_CN',
     type: 'website',
   },
