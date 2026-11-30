@@ -77,7 +77,7 @@ export default function PriceHikeClient() {
           </nav>
 
       <section id="verizon-fios" className="mx-auto my-8 max-w-5xl scroll-mt-24 rounded-2xl border border-[#D8E2EA] bg-[#EDF5F9] p-5 sm:p-7">
-        <h2 className="text-2xl font-black">Verizon Fios：18 项涨价排查</h2>
+        <h2 className="text-2xl font-black">Verizon Fios 涨价怎么办？18 项账单排查</h2><p className="mt-3 leading-7">先核对价格保证期限、AutoPay 与无纸账单折扣、Mobile + Home 优惠和路由器费用，再询问现有客户可用方案。</p><p className="mt-3 font-bold">鸿达电讯中文客服</p><div className="mt-4 grid grid-cols-2 gap-3"><a href="tel:+15108496191" className="rounded-xl bg-[#164B78] p-3 text-center font-bold text-white">电话咨询</a><Link href="/contact#wechat-qr" className="rounded-xl bg-[#07A650] px-4 py-3 text-center font-bold text-white">微信在线咨询</Link></div>
         <p className="mt-3 leading-7">这是一份按账单项目组织的排查清单，不是所有客户都必然适用的收费。按顺序检查最近两期账单、当时订单、优惠条款和运营商通知；识别月费与一次性费用。</p>
         <ol className="mt-4 grid list-decimal gap-x-8 gap-y-2 pl-5 leading-7 md:grid-cols-2">
           {["促销优惠到期","旧套餐合同优惠期限结束","价格保证条件或期限变化","AutoPay 折扣取消","自动付款方式不符合条件","Paper-free Billing 状态变化","旧 Mobile + Home 优惠失效","改 Fios 服务后失去原优惠","升级或调整网速档位","旧套餐路由器租赁费用","新增 WiFi 设备或附加覆盖服务","Fios TV、机顶盒和 DVR 费用","广播电视及区域体育相关费用","新安装激活或按比例计费","逾期及恢复服务费","上门维修或服务变更费","旧合约适用的提前终止费","取消或换设备后未归还设备费用"].map((item) => <li key={item}>{item}</li>)}
@@ -108,10 +108,10 @@ export default function PriceHikeClient() {
               </section>
               <section aria-labelledby="assisted-check-heading" data-contact-location="price_hike_hero" className="flex flex-col rounded-2xl border border-[#D5E5EC] bg-[#F4F8FA] p-5 sm:p-6">
                 <h2 id="assisted-check-heading" className="text-xl font-black">客服帮查</h2>
-                <p className="mt-3 flex-1 leading-7 text-[#526170]">不想自己查？中文客服协助核对账单。</p>
+                <p className="mt-3 flex-1 leading-7 text-[#526170]">不想自己查？鸿达电讯中文客服协助核对账单。</p>
                 <div className="mt-5 flex flex-col gap-3">
                   <a href="tel:15108496191" className="page-nav-button min-h-12 justify-center focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#164B78]">电话咨询：510-849-6191</a>
-                  <Link href="/contact#wechat-qr" data-contact-method="wechat" className="page-nav-button min-h-12 justify-center focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#164B78]">微信在线咨询</Link>
+                  <Link href="/contact#wechat-qr" data-contact-method="wechat" className="rounded-xl bg-[#07A650] px-4 py-3 text-center font-bold text-white">微信在线咨询</Link>
                 </div>
               </section>
             </div>
@@ -401,9 +401,9 @@ export default function PriceHikeClient() {
           <h2 id="internet-official-sources" className="text-2xl font-black">官方规则与适用范围</h2>
           <p className="mt-3 text-sm leading-7 text-[#526170]">核实日期：2026年10月11日。以下来源用于核对对应运营商的规则，不代表已经核实你的账户，也不能套用于其他运营商、商业账户或所有旧套餐。最终以当前账单、订单和活动条款为准。</p>
           <ul className="mt-4 list-disc space-y-3 pl-5 text-sm leading-7 text-[#526170]">
-            <li><a href="https://www.xfinity.com/support/articles/automatic-payment-paperless-billing" className="font-semibold text-[#164B78] underline underline-offset-4">Xfinity 自动付款与无纸账单折扣</a>：付款方式、服务资格及生效账期会影响折扣；此规则仅用于核对符合条件的 Xfinity 账户。</li>
-            <li><a href="https://www.xfinity.com/support/articles/most-common-taxes-fees-surcharges-on-your-bill" className="font-semibold text-[#164B78] underline underline-offset-4">Xfinity 设备租赁与其他收费</a>：设备费可能包含在服务价格或促销中，促销结束后可能恢复；按实际租赁设备和账单项目确认。</li>
-            <li><a href="https://www.xfinity.com/support/articles/new-bill-design" className="font-semibold text-[#164B78] underline underline-offset-4">Xfinity 账单阅读说明</a>：区分月费、部分账期、一次性费用和税费，并核对账单变化说明。</li>
+            <li>Xfinity 自动付款与无纸账单折扣：付款方式、服务资格及生效账期会影响折扣；此规则仅用于核对符合条件的 Xfinity 账户。</li>
+            <li>Xfinity 设备租赁与其他收费：设备费可能包含在服务价格或促销中，促销结束后可能恢复；按实际租赁设备和账单项目确认。</li>
+            <li>Xfinity 账单阅读说明：区分月费、部分账期、一次性费用和税费，并核对账单变化说明。</li>
           </ul>
         </section>
 
