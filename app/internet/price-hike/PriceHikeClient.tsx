@@ -86,6 +86,7 @@ export default function PriceHikeClient() {
         <Link href="/bill-optimization" className="mt-4 inline-block font-bold text-[#164B78] underline">← 返回运营商涨价总入口</Link>
       </section>
 
+<section className="mt-6 rounded-2xl border border-[#D8E2EA] bg-white p-4 sm:p-6"><h2 className="text-2xl font-black">Verizon Fios 宽带设备退还保姆级教程</h2><ol className="mt-4 list-decimal space-y-3 pl-5 leading-7"><li><strong>到哪里退、带什么：</strong>指定 The UPS Store；部分地区指定 Verizon 门店。设备、电源线，建议带取消订单号。</li><li><strong>是否付运费：</strong>官方安排打包寄送。</li><li><strong>退还期限：</strong>30天。取消或更换设备后按官方通知尽早退还。</li><li><strong>未退设备收费：</strong>常见路由器 $200、扩展器 $145–175。</li><li><strong>保留收据：</strong>保存收据及确认邮件，抵扣可能需两个账期。退还前拍摄设备序列号，保存凭证直到最终账单结清。</li></ol><p className="mt-3 leading-7">资料核查：2026 年 11 月 29 日，运营商官方设备退还政策及住宅服务条款。</p><div className="mt-4 grid grid-cols-2 gap-3"><a href="tel:+15108496191" className="rounded-xl bg-[#164B78] p-3 text-center font-bold text-white">电话咨询</a><Link href="/contact#wechat-qr" className="rounded-xl bg-[#07A650] p-3 text-center font-bold text-white">微信在线咨询</Link></div></section>
           {/* HERO */}
           <section className="mx-auto mt-4 max-w-4xl text-center">
             <p className="text-sm font-bold tracking-wide text-[#2786A5]">
