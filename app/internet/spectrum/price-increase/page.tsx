@@ -104,11 +104,11 @@ export default function SpectrumPriceIncreasePage() {
               <a href="https://www.spectrum.com/contact-spectrum" target="_blank" rel="noopener noreferrer" className="mt-4 inline-block font-semibold text-[#164B78] underline">查看 Spectrum 官方客服页面</a>
             </div>
             <div className="rounded-2xl border border-[#D8E2EA] bg-white p-5">
-              <h3 className="text-xl font-bold">方式二：联系Oceanver中文客服</h3>
-              <p className="mt-3 leading-7">英文沟通不方便，或不清楚账单该问什么？可以联系<strong>Oceanver中文客服</strong>，先用中文梳理涨价项目，准备应向 Spectrum 核实的问题，并讨论可选择的调整方案。</p>
-              <p className="mt-3 leading-7">Oceanver 中文咨询专线：<a href="tel:+15108496191" className="font-bold text-[#164B78] underline">510-849-6191</a>。</p>
+              <h3 className="text-xl font-bold">方式二：联系鸿达电讯中文客服</h3>
+              <p className="mt-3 leading-7">英文沟通不方便，或不清楚账单该问什么？可以联系<strong>鸿达电讯中文客服</strong>，先用中文梳理涨价项目，准备应向 Spectrum 核实的问题，并讨论可选择的调整方案。</p>
+              <p className="mt-3 leading-7">鸿达电讯中文咨询专线：<a href="tel:+15108496191" className="font-bold text-[#164B78] underline">510-849-6191</a>。</p>
               <p className="mt-3 text-sm leading-7">中文客服可提供中文说明与方案比较协助；Spectrum 账户费用调整、授权验证与最终优惠由 Spectrum 按账户实际资格决定。请勿提供账户密码或一次性验证码。</p>
-              <Link href="/contact" className="mt-4 inline-block font-semibold text-[#164B78] underline">用中文说明账单问题</Link>
+              <Link href="/contact#wechat-qr" className="mt-4 inline-block font-semibold text-[#164B78] underline">微信在线咨询</Link>
             </div>
           </div>
           <p className="mt-4 leading-8"><strong>无论选哪条路，都要确认四件事：</strong>新的每月总费用、优惠能持续多久、是否产生一次性收费、下一期账单何时生效。最好保留聊天记录或客服提供的确认号码。</p>
@@ -156,7 +156,7 @@ export default function SpectrumPriceIncreasePage() {
         </section>
 
         <section className="mt-10 rounded-2xl bg-[#EDF5F9] p-6">
-          <h2 className="text-xl font-black">Spectrum 账单涨价，看不懂怎么处理？</h2>
+          <h2 className="text-xl font-black">Spectrum 账单涨价？联系鸿达电讯中文客服</h2>
           <p className="mt-3 leading-7">可以先遮盖姓名、账户号码、地址和付款信息，再整理最近两期账单的费用项目，联系中文客服讨论下一步。我们会优先帮助你弄清问题，而不是直接建议换运营商。</p>
           <div className="mt-4 grid grid-cols-2 gap-3"><a href="tel:+15108496191" className="rounded-xl bg-[#164B78] p-3 text-center font-bold text-white">电话咨询</a><Link href="/contact#wechat-qr" className="rounded-xl border border-[#164B78] bg-white p-3 text-center font-bold text-[#164B78]">微信在线咨询</Link></div>
         </section>
