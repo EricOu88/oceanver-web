@@ -594,6 +594,7 @@ export default function XfinityFAQClient() {
 
       <p className="mx-auto mt-6 max-w-4xl text-center text-sm text-[#526170]">最后更新：2026 年 11 月 12 日（美西时间）。运营商收费条件请以当前账户和官方政策为准。</p>
 
+<section className="mt-6 rounded-2xl border border-[#D8E2EA] bg-white p-4 sm:p-6"><h2 className="text-2xl font-black">Xfinity 宽带设备退还保姆级教程</h2><ol className="mt-4 list-decimal space-y-3 pl-5 leading-7"><li><strong>到哪里退、带什么：</strong>Xfinity 门店或 UPS 收件点。设备、遥控器、电源线；网上申请需账户登录信息。</li><li><strong>是否付运费：</strong>官方预付标签。</li><li><strong>退还期限：</strong>10天。取消或更换设备后按官方通知尽早退还。</li><li><strong>未退设备收费：</strong>按设备收费标准。</li><li><strong>保留收据：</strong>门店收据或追踪号码；邮寄入账可能需两周。退还前拍摄设备序列号，保存凭证直到最终账单结清。</li></ol><p className="mt-3 leading-7">资料核查：2026 年 11 月 29 日，运营商官方设备退还政策及住宅服务条款。</p><div className="mt-4 grid grid-cols-2 gap-3"><a href="tel:+15108496191" className="rounded-xl bg-[#164B78] p-3 text-center font-bold text-white">电话咨询</a><Link href="/contact#wechat-qr" className="rounded-xl bg-[#07A650] p-3 text-center font-bold text-white">微信在线咨询</Link></div></section>
       {/* 人工边界 */}
       <section className="mx-auto mt-4 max-w-4xl text-center">
         <CircleHelp
