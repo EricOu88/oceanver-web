@@ -157,7 +157,8 @@ export default function FrontierPriceIncreasePage() {
           <div className="mt-4 grid grid-cols-2 gap-3"><a href="tel:+15108496191" className="rounded-xl bg-[#164B78] p-3 text-center font-bold text-white">电话咨询</a><Link href="/contact#wechat-qr" className="rounded-xl bg-[#07A650] p-3 text-center font-bold text-white">微信在线咨询</Link></div>
         </section>
         <p className="mt-8 text-sm leading-7 text-[#526170]">最后更新：2026 年 11 月 29 日（美西时间）。原政策资料核查：2026 年 11 月 3 日。</p>
-      </article>
+      <section className="mt-6 rounded-2xl border border-[#D8E2EA] bg-white p-4 sm:p-6"><h2 className="text-2xl font-black">Frontier 宽带设备退还保姆级教程</h2><ol className="mt-4 list-decimal space-y-3 pl-5 leading-7"><li><strong>到哪里退、带什么：</strong>The UPS Store 或官方退还邮寄套件。短信或邮件 QR Code、指定设备和电源线。</li><li><strong>是否付运费：</strong>使用官方寄送流程；可能另有设备处理费。</li><li><strong>退还期限：</strong>30天。取消或更换设备后按官方通知尽早退还。</li><li><strong>未退设备收费：</strong>每台最高 $500。</li><li><strong>保留收据：</strong>保存 UPS 收据并核对后续账单。退还前拍摄设备序列号，保存凭证直到最终账单结清。</li></ol><p className="mt-3 leading-7">资料核查：2026 年 11 月 29 日，运营商官方设备退还政策及住宅服务条款。</p><div className="mt-4 grid grid-cols-2 gap-3"><a href="tel:+15108496191" className="rounded-xl bg-[#164B78] p-3 text-center font-bold text-white">电话咨询</a><Link href="/contact#wechat-qr" className="rounded-xl bg-[#07A650] p-3 text-center font-bold text-white">微信在线咨询</Link></div></section>
+</article>
     </main>
   )
 }
