@@ -8,7 +8,6 @@ const description = 'AT&T 宽带账单多了 5 美元？区分 2026 年 8 月、
 export const metadata: Metadata = {
   title: { absolute: title + '｜Oceanver' },
   description,
-  robots: { index: false, follow: true },
   alternates: { canonical: url },
   openGraph: { title, description, url, siteName: 'Oceanver', locale: 'zh_CN', type: 'article' },
 }
@@ -42,7 +41,7 @@ export default function ATTInternetPriceIncreasePage() {
         mainEntityOfPage: { '@id': url + '#webpage' },
         inLanguage: 'zh-CN',
         datePublished: '2026-11-03',
-        dateModified: '2026-11-12',
+        dateModified: '2026-11-29',
         author: { '@type': 'Organization', name: 'Oceanver' },
         publisher: { '@type': 'Organization', name: 'Oceanver' },
       },
@@ -57,7 +56,7 @@ export default function ATTInternetPriceIncreasePage() {
           <Link href="/internet/price-hike" className="underline">其他宽带涨价问题</Link>
         </nav>
         <p className="text-sm font-bold text-[#2786A5]">Oceanver · AT&amp;T 已有宽带客户 · 2026 年 11 月 3 日核查</p>
-        <h1 className="mt-3 text-3xl font-black leading-tight md:text-4xl">{title}</h1>
+        <h1 className="mt-3 text-3xl font-black leading-tight md:text-4xl">{title}</h1><section className="mt-5 rounded-2xl border border-[#D8E2EA] bg-white p-5"><h2 className="text-xl font-black">AT&amp;T 涨价了，怎样降低月费？</h2><p className="mt-3 leading-7">先确认是否属于官方调价批次，再核对 AutoPay、无纸账单折扣及现有套餐。每月多付 $5，一年就是 $60。</p><p className="mt-3 leading-7">联系鸿达电讯中文客服，协助核对账单与可选降费方案。</p><div className="mt-4 grid grid-cols-2 gap-3"><a href="tel:+15108496191" className="rounded-xl bg-[#164B78] p-3 text-center font-bold text-white">电话咨询</a><Link href="/contact#wechat-qr" className="rounded-xl bg-[#07A650] p-3 text-center font-bold text-white">微信在线咨询</Link></div></section>
         <p className="best-answer speakable-summary mt-5 text-lg leading-8" data-page-answer>
           AT&amp;T 宽带账单每月多了 5 美元，先别急着取消。2026 年不同批次的调价，适用套餐和开通日期不同：12 月的新一轮调整不包括当前 Fiber 和 Internet Air，但部分老用户已属于此前的调整范围。先用下表核对，再检查账单与折扣。
         </p>
@@ -84,7 +83,7 @@ export default function ATTInternetPriceIncreasePage() {
               </tbody>
             </table>
           </div>
-          <p className="mt-3 text-sm leading-7 text-[#526170]">资料依据：<a href="https://www.att.com/support/article/internet/KM1260426/" target="_blank" rel="noopener noreferrer" className="font-semibold text-[#164B78] underline">AT&amp;T 官方家庭宽带价格调整通知</a>（2026 年 11 月 3 日核对）。2025 年底曾有另一轮涨价，不应与上述批次混淆。若你的账单涨幅不是 $5，仍按下面方法逐项核对。</p>
+          <p className="mt-3 text-sm leading-7 text-[#526170]">资料依据：AT&amp;T 官方家庭宽带价格调整通知（2026 年 11 月 3 日核对）。2025 年底曾有另一轮涨价，不应与上述批次混淆。若你的账单涨幅不是 $5，仍按下面方法逐项核对。</p>
           <h3 className="mt-7 text-xl font-bold">先确认你的账单到底是哪一项增加</h3>
           <p className="mt-3 leading-8">先打开 AT&amp;T 账户的 Billing Center，对比最近两期账单。AT&amp;T 官方提供 <strong>See what changed</strong>（查看变化）的账单差异入口，若账户页面显示，可展开核对具体收费项目。还可以查账单中的 <strong>News you can use</strong>、邮件和纸质通知，核对服务名称、开通日期以及实际生效时间。</p>
           <ol className="mt-4 list-decimal space-y-3 pl-6 leading-8">
@@ -95,7 +94,7 @@ export default function ATTInternetPriceIncreasePage() {
             <li><strong>附加项目：</strong>核对静态 IP、Wi-Fi 扩展、网络安全服务、安装或其他服务是否新增，以及这些项目是否会每月重复。</li>
           </ol>
           <p className="mt-4 rounded-xl bg-[#EDF5F9] p-4 leading-7"><strong>举例说明（非真实案例）：</strong>上月 $60，这个月 $75。如果原有 $10 折扣停止、另外产生 $5 一次性费用，就不能把全部 $15 都当成每月永久涨价。若基础价仅持续增加 $5，12 个月相当于多付 $60；是否换网仍应算上安装、重叠账期和捆绑折扣的变化。</p>
-          <a href="https://www.att.com/support/article/my-account/KM1051879/" target="_blank" rel="noopener noreferrer" className="mt-3 inline-block font-semibold text-[#164B78] underline">AT&amp;T 官方：账单为什么发生变化</a>
+          AT&amp;T 官方：账单为什么发生变化
         </section>
 
         <section id="billing-checklist" className="mt-9 rounded-2xl border border-[#D8E2EA] bg-[#F4F8FA] p-5 sm:p-6">
@@ -118,14 +117,14 @@ export default function ATTInternetPriceIncreasePage() {
               <blockquote className="mt-2 border-l-4 border-[#2786A5] pl-4 leading-7 text-[#526170]">My AT&amp;T Internet bill went up. Could you review the charges, explain which discounts ended, and check whether there is a lower-cost plan or any discount available for my existing account? Please confirm the final monthly price, any one-time fees, and when the price may change again.</blockquote>
               <p className="mt-3 text-sm leading-7 text-[#526170]"><strong>中文意思：</strong>我的 AT&amp;T 宽带账单上涨了，请说明具体变化的收费项、哪些折扣结束，以及现有账户有没有更低价方案。变更前，请确认最终月费、一次性费用和下次价格可能变化的时间。</p>
               <p className="mt-3 text-sm leading-7">如果前台无法说明优惠资格，可询问是否有适合现有客户的账单或账户方案；不要假设一定有 retention 特价，也不要声称已经准备取消服务以换取优惠。</p>
-              <a href="https://www.att.com/support/internet/" target="_blank" rel="noopener noreferrer" className="mt-3 inline-block font-semibold text-[#164B78] underline">AT&amp;T 官方宽带客服入口</a>
+              AT&amp;T 官方宽带客服入口
             </div>
             <div className="rounded-2xl border border-[#D8E2EA] bg-white p-5">
               <h3 className="text-xl font-bold">联系Oceanver，获取中文账单核对协助</h3>
-              <p className="mt-3 leading-7">不方便用英文核对价格，或者看不懂优惠和收费明细？可以联系<strong>Oceanver中文客服</strong>，协助整理最近两期账单、找出变化项目、准备向 AT&amp;T 询问的问题，并比较调整服务的可行性。</p>
+              <p className="mt-3 leading-7">不方便用英文核对价格，或者看不懂优惠和收费明细？可以联系<strong>鸿达电讯中文客服</strong>，协助整理最近两期账单、找出变化项目、准备向 AT&amp;T 询问的问题，并比较调整服务的可行性。</p>
               <p className="mt-3 leading-7">Oceanver 专用中文咨询：<a href="tel:+15108496191" className="font-bold text-[#164B78] underline">510-849-6191</a></p>
               <p className="mt-3 text-sm leading-7">Oceanver并非 AT&amp;T 官方客服或账单争议裁决部门；账户验证、折扣资格、费用更改和正式报价最终由 AT&amp;T 决定。首次咨询只需提供脱敏后的收费项目，不要发送密码、一次性验证码、完整账户资料或未遮盖个人信息的账单。查询地址覆盖时，再通过合适的私密渠道提供必要地址。</p>
-              <Link href="/contact" className="mt-3 inline-block font-semibold text-[#164B78] underline">中文咨询入口</Link>
+              <Link href="/contact#wechat-qr" className="mt-3 inline-block rounded-xl bg-[#07A650] px-4 py-3 text-center font-bold text-white">微信在线咨询</Link>
             </div>
           </div>
           <p className="mt-4 leading-8"><strong>打完电话务必记下：</strong>调整后的含附加项目月费、优惠到期日期、是否产生一次性费用、改档生效日期，以及客服确认号码。下期账单再核对是否落实。</p>
@@ -134,7 +133,7 @@ export default function ATTInternetPriceIncreasePage() {
         <section id="adjust" className="mt-10 scroll-mt-6">
           <h2 className="text-2xl font-black">第三步：先调整 AT&amp;T 服务和折扣，不一定要换运营商</h2>
           <ul className="mt-4 list-disc space-y-3 pl-6 leading-8">
-            <li><strong>AutoPay：</strong>符合条件的 AT&amp;T 家庭宽带账户，使用银行账户或 AT&amp;T Points Plus Card from Citi 自动付款可享每月 $10 折扣，使用借记卡可享 $5；其他信用卡通常没有该 AutoPay 折扣，Internet Air 的 AutoPay 折扣则为每月 $5，具体仍以账户资格为准。<strong>必须同时开通无纸化账单</strong>。新设置可能需要最多两个账单周期生效；在账户显示 AutoPay 已安排付款之前，仍应按原方式按时支付。<a href="https://www.att.com/deals/autopay-discount/" target="_blank" rel="noopener noreferrer" className="font-semibold text-[#164B78] underline">查看 AT&amp;T 官方 AutoPay 规则</a>。</li>
+            <li><strong>AutoPay：</strong>符合条件的 AT&amp;T 家庭宽带账户，使用银行账户或 AT&amp;T Points Plus Card from Citi 自动付款可享每月 $10 折扣，使用借记卡可享 $5；其他信用卡通常没有该 AutoPay 折扣，Internet Air 的 AutoPay 折扣则为每月 $5，具体仍以账户资格为准。<strong>必须同时开通无纸化账单</strong>。新设置可能需要最多两个账单周期生效；在账户显示 AutoPay 已安排付款之前，仍应按原方式按时支付。查看 AT&amp;T 官方 AutoPay 规则。</li>
             <li><strong>Internet 服务档位：</strong>如果 1 Gbps 的速度长期没有用足，可询问现有账户是否可以调整到满足需求、总费用更合适的档位；先比较上传需求，不要因为单个房间 Wi-Fi 慢就直接升级套餐。</li>
             <li><strong>手机 + 宽带折扣：</strong>确认是否有绑定服务相关优惠、条件与失效风险；换宽带也可能影响已有手机或组合折扣。不能为了获得折扣而忽略新增手机线路的总成本。</li>
             <li><strong>Fiber / Internet Air / 旧式宽带：</strong>不要把别的地址新客户广告价格视为你原账户可以直接领取的价；先检查地址、产品类型、资格和转换成本。</li>
@@ -153,7 +152,7 @@ export default function ATTInternetPriceIncreasePage() {
             <li>更换套餐前确认原有折扣会不会失效，网关是否需要更换，以及是否会产生技术人员安装费用。</li>
             <li><strong>取消或更换服务：</strong>AT&amp;T 要求需要归还的设备在服务变更或断开后的 21 天内归还。带上设备和账户号码到指定 FedEx Office Pack &amp; Ship 或 The UPS Store，由店员扫描并保留收据；不要投进寄件箱。墙上的 Fiber Jack、ONT 等固定设备不要自行拆除。归还清单因服务类型不同，应按官方邮件核对。</li>
           </ul>
-          <a href="https://www.att.com/support/how-to/internet/equipment-return/" target="_blank" rel="noopener noreferrer" className="mt-3 inline-block font-semibold text-[#164B78] underline">AT&amp;T 官方设备归还步骤</a>
+          AT&amp;T 官方设备归还步骤
         </section>
 
         <section id="review" className="mt-10 scroll-mt-6">
@@ -180,16 +179,16 @@ export default function ATTInternetPriceIncreasePage() {
           <h2 className="text-xl font-black">AT&amp;T 宽带涨价，英文谈价不方便？</h2>
           <p className="mt-3 leading-7">可以把最近两期账单的费用项目整理出来，遮盖姓名、账户号码、详细地址及付款信息后联系中文客服。我们先帮助你判断涨价原因，区分可尝试调整的项目；如果需要比较替代服务，再按具体地址确认 AT&amp;T、Xfinity、Spectrum 的覆盖和完整成本，不直接建议你更换运营商。</p>
           <Link href="/internet/providers" className="mt-3 block font-semibold text-[#164B78] underline">比较不同宽带的长期费用与地址条件</Link>
-          <a href="tel:+15108496191" className="mt-4 inline-block rounded-xl bg-[#164B78] px-5 py-3 font-bold text-white">中文咨询：510-849-6191</a>
+          <div className="mt-4 grid grid-cols-2 gap-3"><a href="tel:+15108496191" className="rounded-xl bg-[#164B78] p-3 text-center font-bold text-white">电话咨询</a><Link href="/contact#wechat-qr" className="rounded-xl bg-[#07A650] p-3 text-center font-bold text-white">微信在线咨询</Link></div>
         </section>
         <section className="mt-8 text-sm leading-7 text-[#526170]">
           <p><strong>官方核查来源：</strong>{' '}
-            <a className="underline" href="https://www.att.com/support/article/my-account/KM1051879/" target="_blank" rel="noopener noreferrer">账单变化说明</a>、
-            <a className="underline" href="https://www.att.com/deals/autopay-discount/" target="_blank" rel="noopener noreferrer">AutoPay 折扣规则</a>、
-            <a className="underline" href="https://www.att.com/support/internet/" target="_blank" rel="noopener noreferrer">家庭宽带客服</a>、
-            <a className="underline" href="https://www.att.com/support/how-to/internet/equipment-return/" target="_blank" rel="noopener noreferrer">设备归还步骤</a>。
+            账单变化说明、
+            AutoPay 折扣规则、
+            家庭宽带客服、
+            设备归还步骤。
           </p>
-          <p className="mt-2">最后更新：2026 年 11 月 12 日（美西时间）。原政策资料核查：2026 年 11 月 3 日。本文不代表 AT&amp;T 官方承诺降价，账户费用和资格须以运营商确认结果为准。Oceanver 提供问题核对信息；账户变更、退款和维修由运营商确认或处理。</p>
+          <p className="mt-2">最后更新：2026 年 11 月 29 日（美西时间）。原政策资料核查：2026 年 11 月 3 日。</p>
         </section>
       </article>
     </main>
