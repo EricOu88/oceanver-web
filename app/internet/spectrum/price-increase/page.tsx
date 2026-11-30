@@ -51,7 +51,7 @@ export default function SpectrumPriceIncreasePage() {
         <section className="mt-5 rounded-2xl border border-[#D8E2EA] bg-white p-5">
 <h2 className="text-xl font-black">Spectrum 涨价了，怎样降低月费？</h2>
 <p className="mt-3 leading-7">优惠到期、标准月费调整和设备收费是常见原因。每月多付 $20，一年就是 $240；如果多付 $30，一年就是 $360。先核对账单，再询问 Retention（客户挽留部门）是否有老客户优惠、较低价格的套餐或可取消的附加服务。</p>
-<p className="mt-3 leading-7">Spectrum 官方资费披露（2026 年 7 月 29 日修订）说明促销结束后适用标准资费；现行套餐通常包含 modem，部分旧套餐例外。。</p>
+<p className="mt-3 leading-7">Spectrum 官方资费披露（2026 年 7 月 29 日修订）说明促销结束后适用标准资费；现行套餐通常包含 modem，部分旧套餐例外。</p>
 <div className="mt-4 grid grid-cols-2 gap-3"><a href="tel:+15108496191" className="rounded-xl bg-[#164B78] p-3 text-center font-bold text-white">电话咨询</a><Link href="/contact#wechat-qr" className="inline-block rounded-xl bg-[#07A650] px-4 py-3 text-center font-bold text-white">微信在线咨询</Link></div>
 </section>
 <nav aria-label="本文目录" className="my-7 rounded-2xl border border-[#D8E2EA] bg-[#EDF5F9] p-5">
