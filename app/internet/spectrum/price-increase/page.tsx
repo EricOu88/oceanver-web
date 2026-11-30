@@ -51,8 +51,8 @@ export default function SpectrumPriceIncreasePage() {
         <section className="mt-5 rounded-2xl border border-[#D8E2EA] bg-white p-5">
 <h2 className="text-xl font-black">Spectrum 涨价了，怎样降低月费？</h2>
 <p className="mt-3 leading-7">优惠到期、标准月费调整和设备收费是常见原因。每月多付 $20，一年就是 $240；如果多付 $30，一年就是 $360。先核对账单，再询问 Retention（客户挽留部门）是否有老客户优惠、较低价格的套餐或可取消的附加服务。</p>
-<p className="mt-3 leading-7">Spectrum 官方资费披露（2026 年 7 月 29 日修订）说明促销结束后适用标准资费；现行套餐通常包含 modem，部分旧套餐例外。<a className="underline" href="https://www.spectrum.com/policies/spectrum-broadband-disclosure">查看官方资费</a>。</p>
-<div className="mt-4 grid grid-cols-2 gap-3"><a href="tel:+15108496191" className="rounded-xl bg-[#164B78] p-3 text-center font-bold text-white">电话咨询</a><Link href="/contact#wechat-qr" className="rounded-xl border border-[#164B78] p-3 text-center font-bold text-[#164B78]">微信在线咨询</Link></div>
+<p className="mt-3 leading-7">Spectrum 官方资费披露（2026 年 7 月 29 日修订）说明促销结束后适用标准资费；现行套餐通常包含 modem，部分旧套餐例外。。</p>
+<div className="mt-4 grid grid-cols-2 gap-3"><a href="tel:+15108496191" className="rounded-xl bg-[#164B78] p-3 text-center font-bold text-white">电话咨询</a><Link href="/contact#wechat-qr" className="inline-block rounded-xl bg-[#07A650] px-4 py-3 text-center font-bold text-white">微信在线咨询</Link></div>
 </section>
 <nav aria-label="本文目录" className="my-7 rounded-2xl border border-[#D8E2EA] bg-[#EDF5F9] p-5">
           <h2 className="text-lg font-bold">按顺序处理</h2>
@@ -101,14 +101,14 @@ export default function SpectrumPriceIncreasePage() {
               <p className="mt-3 text-sm font-semibold">可以这样说：</p>
               <blockquote className="mt-2 border-l-4 border-[#2786A5] pl-4 leading-7 text-[#526170]">My Spectrum Internet bill increased this month. Could you explain the charges and check whether my account qualifies for a lower-cost plan or any available discounts? Please tell me the new monthly total and how long the price lasts.</blockquote>
               <p className="mt-3 text-sm leading-7">询问是否有账户适用的优惠、套餐调整、优惠有效期和税费；如需转接账单或保留客户团队，可询问客服是否有对应部门，不保证可获得特定优惠。</p>
-              <a href="https://www.spectrum.com/contact-spectrum" target="_blank" rel="noopener noreferrer" className="mt-4 inline-block font-semibold text-[#164B78] underline">查看 Spectrum 官方客服页面</a>
+              
             </div>
             <div className="rounded-2xl border border-[#D8E2EA] bg-white p-5">
               <h3 className="text-xl font-bold">方式二：联系鸿达电讯中文客服</h3>
               <p className="mt-3 leading-7">英文沟通不方便，或不清楚账单该问什么？可以联系<strong>鸿达电讯中文客服</strong>，先用中文梳理涨价项目，准备应向 Spectrum 核实的问题，并讨论可选择的调整方案。</p>
               <p className="mt-3 leading-7">鸿达电讯中文咨询专线：<a href="tel:+15108496191" className="font-bold text-[#164B78] underline">510-849-6191</a>。</p>
               <p className="mt-3 text-sm leading-7">中文客服可提供中文说明与方案比较协助；Spectrum 账户费用调整、授权验证与最终优惠由 Spectrum 按账户实际资格决定。请勿提供账户密码或一次性验证码。</p>
-              <Link href="/contact#wechat-qr" className="mt-4 inline-block font-semibold text-[#164B78] underline">微信在线咨询</Link>
+              <Link href="/contact#wechat-qr" className="inline-block rounded-xl bg-[#07A650] px-4 py-3 text-center font-bold text-white">微信在线咨询</Link>
             </div>
           </div>
           <p className="mt-4 leading-8"><strong>无论选哪条路，都要确认四件事：</strong>新的每月总费用、优惠能持续多久、是否产生一次性收费、下一期账单何时生效。最好保留聊天记录或客服提供的确认号码。</p>
@@ -141,7 +141,7 @@ export default function SpectrumPriceIncreasePage() {
             <li>准备购买自有设备前，先问是否兼容当前套餐、是否会取消对应收费和影响哪些支持服务。</li>
             <li>如更换、取消服务，确认需要归还哪些设备、归还期限和凭证；保留退还收据，之后核对是否有未归还设备费。</li>
           </ul>
-          <a className="mt-3 inline-block font-semibold text-[#164B78] underline" href="https://www.spectrum.com/policies/spectrum-broadband-disclosure" target="_blank" rel="noopener noreferrer">Spectrum 官方设备与费用披露</a>
+          
         </section>
 
         <section id="annual" className="mt-10">
@@ -158,7 +158,7 @@ export default function SpectrumPriceIncreasePage() {
         <section className="mt-10 rounded-2xl bg-[#EDF5F9] p-6">
           <h2 className="text-xl font-black">Spectrum 账单涨价？联系鸿达电讯中文客服</h2>
           <p className="mt-3 leading-7">可以先遮盖姓名、账户号码、地址和付款信息，再整理最近两期账单的费用项目，联系中文客服讨论下一步。我们会优先帮助你弄清问题，而不是直接建议换运营商。</p>
-          <div className="mt-4 grid grid-cols-2 gap-3"><a href="tel:+15108496191" className="rounded-xl bg-[#164B78] p-3 text-center font-bold text-white">电话咨询</a><Link href="/contact#wechat-qr" className="rounded-xl border border-[#164B78] bg-white p-3 text-center font-bold text-[#164B78]">微信在线咨询</Link></div>
+          <div className="mt-4 grid grid-cols-2 gap-3"><a href="tel:+15108496191" className="rounded-xl bg-[#164B78] p-3 text-center font-bold text-white">电话咨询</a><Link href="/contact#wechat-qr" className="inline-block rounded-xl bg-[#07A650] px-4 py-3 text-center font-bold text-white">微信在线咨询</Link></div>
         </section>
         <p className="mt-2 text-sm text-[#526170]">最后更新：2026 年 11 月 29 日（美西时间）。原政策资料核查：2026 年 11 月 3 日。</p>
       </article>
