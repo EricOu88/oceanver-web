@@ -161,7 +161,7 @@ export default function SpectrumPriceIncreasePage() {
           <div className="mt-4 grid grid-cols-2 gap-3"><a href="tel:+15108496191" className="rounded-xl bg-[#164B78] p-3 text-center font-bold text-white">电话咨询</a><Link href="/contact#wechat-qr" className="inline-block rounded-xl bg-[#07A650] px-4 py-3 text-center font-bold text-white">微信在线咨询</Link></div>
         </section>
         <p className="mt-2 text-sm text-[#526170]">最后更新：2026 年 11 月 29 日（美西时间）。原政策资料核查：2026 年 11 月 3 日。</p>
-      <section className="mt-6 rounded-2xl border border-[#D8E2EA] bg-white p-4 sm:p-6"><h2 className="text-2xl font-black">Spectrum 宽带设备退还保姆级教程</h2><ol className="mt-4 list-decimal space-y-3 pl-5 leading-7"><li><strong>到哪里退、带什么：</strong>Spectrum 门店或指定 The UPS Store。设备、电源线，建议带账户号码；光纤 SONU 和专用电源留在原址。</li><li><strong>是否付运费：</strong>使用官方退还渠道，避免自行付费寄送。</li><li><strong>退还期限：</strong>10天。取消或更换设备后按官方通知尽早退还。</li><li><strong>未退设备收费：</strong>Modem $90、Router $90、扩展器 $60。</li><li><strong>保留收据：</strong>核对设备及日期，保存收据。退还前拍摄设备序列号，保存凭证直到最终账单结清。</li></ol><p className="mt-3 leading-7">资料核查：2026 年 11 月 29 日，运营商官方设备退还政策及住宅服务条款。</p><div className="mt-4 grid grid-cols-2 gap-3"><a href="tel:+15108496191" className="rounded-xl bg-[#164B78] p-3 text-center font-bold text-white">电话咨询</a><Link href="/contact#wechat-qr" className="rounded-xl bg-[#07A650] p-3 text-center font-bold text-white">微信在线咨询</Link></div></section>
+      <Link href="/internet/diagnosis#return-spectrum" className="mt-4 block rounded-xl border border-[#D5E5EC] bg-white p-4 font-bold text-[#164B78]">查看Spectrum设备退还教程 →</Link>
 </article>
     </main>
   )
