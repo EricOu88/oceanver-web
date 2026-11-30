@@ -76,27 +76,19 @@ export default function PriceHikeClient() {
           </Link>
           </nav>
 
-      <section id="verizon-fios" className="mx-auto my-8 max-w-5xl scroll-mt-24 rounded-2xl border border-[#D8E2EA] bg-[#EDF5F9] p-5 sm:p-7">
-        <h2 className="text-2xl font-black">Verizon Fios：18 项涨价排查</h2>
-        <p className="mt-3 leading-7">这是一份按账单项目组织的排查清单，不是所有客户都必然适用的收费。按顺序检查最近两期账单、当时订单、优惠条款和运营商通知；识别月费与一次性费用。</p>
-        <ol className="mt-4 grid list-decimal gap-x-8 gap-y-2 pl-5 leading-7 md:grid-cols-2">
-          {["促销优惠到期","旧套餐合同优惠期限结束","价格保证条件或期限变化","AutoPay 折扣取消","自动付款方式不符合条件","Paper-free Billing 状态变化","旧 Mobile + Home 优惠失效","改 Fios 服务后失去原优惠","升级或调整网速档位","旧套餐路由器租赁费用","新增 WiFi 设备或附加覆盖服务","Fios TV、机顶盒和 DVR 费用","广播电视及区域体育相关费用","新安装激活或按比例计费","逾期及恢复服务费","上门维修或服务变更费","旧合约适用的提前终止费","取消或换设备后未归还设备费用"].map((item) => <li key={item}>{item}</li>)}
-        </ol>
-        <p className="mt-4 text-sm leading-7 text-[#526170]">特别注意：2026 年新旧 Mobile + Home 优惠及套餐变更后的资格须按 Verizon 官方通知核对；也不要将 Fios 与 Verizon 5G Home 混为一谈。账户最终金额、争议与退款资格以运营商核实为准。</p>
-        <Link href="/bill-optimization" className="mt-4 inline-block font-bold text-[#164B78] underline">← 返回运营商涨价总入口</Link>
-      </section>
+
 
           {/* HERO */}
           <section className="mx-auto mt-4 max-w-4xl text-center">
             <p className="text-sm font-bold tracking-wide text-[#2786A5]">
-              美国宽带账单涨价原因排查
+              美国宽带账单优化与降费
             </p>
 
             <h1 className="mt-3 text-3xl font-black tracking-tight sm:text-5xl">
-              现有宽带账单涨价，先确认哪一项变化
+              美国宽带涨价怎么办？
             </h1>
             <p data-page-answer className="best-answer speakable-summary mt-5 text-left leading-7 text-[#526170]">
-              宽带账单变贵，可能来自优惠到期、基础月费调整、AutoPay 折扣变化、设备或附加服务收费、一次性费用，以及套餐、速度档位或组合服务变化。先找出变化项目、金额和生效账期，再向运营商确认该费用是否会持续收取。
+              美国宽带涨价常见原因包括新客户优惠到期、基础月费上涨、AutoPay 折扣取消及设备费增加。先比较最近两期账单，再询问老客户优惠、调整套餐或设备，必要时比较其他运营商。Xfinity、Spectrum、AT&T Fiber 和 Frontier 用户均可按以下方法检查。
             </p>
             <div className="mt-6 grid gap-4 text-left md:grid-cols-2" aria-label="选择账单检查方式">
               <section aria-labelledby="self-check-heading" className="flex flex-col rounded-2xl border border-[#D5E5EC] bg-[#F4F8FA] p-5 sm:p-6">
@@ -118,6 +110,20 @@ export default function PriceHikeClient() {
             <p className="mt-4 text-sm leading-7 text-[#526170]">适合已经使用美国宽带、发现账单总额增加、月费变贵或折扣消失的用户。</p>
 
           </section>
+
+          <section className="mt-6" aria-labelledby="reduce-bill">
+<h2 id="reduce-bill" className="text-2xl font-black sm:text-3xl">美国宽带涨价后的六种降费方法</h2>
+<div className="mt-4 grid gap-3 sm:grid-cols-2">
+{[
+['老客户重新谈价','联系运营商挽留部门，询问当前账户可用的续约优惠，并确认优惠期限和到期价格。'],
+['比较现有优惠套餐','核对同一运营商可选套餐的完整月费，不只看广告起价。'],
+['调整宽带速度','根据家庭实际使用需求选择合适速度，确认降档是否影响现有折扣。'],
+['减少设备及附加费','核对租赁设备、电视和附加服务；自购设备前确认兼容性。'],
+['核实同住人新开户资格','向运营商确认地址、新客户资格及原账户结清要求，不假定换名字一定有优惠。'],
+['比较其他运营商','先核实地址覆盖、安装费用和长期价格，新服务启用后再安排取消旧服务。']
+].map(([title,description])=><article key={title} className="rounded-2xl border border-[#D5E5EC] bg-white p-5"><h3 className="font-bold">{title}</h3><p className="mt-2 leading-7">{description}</p></article>)}
+</div>
+</section>
 
           {/* 涨价原因 */}
           <section id="bill-self-check" tabIndex={-1} aria-labelledby="bill-self-check-heading" className="mt-4 scroll-mt-24">
@@ -346,6 +352,15 @@ export default function PriceHikeClient() {
             </div>
           </section>
 
+                <section id="verizon-fios" className="mx-auto my-8 max-w-5xl scroll-mt-24 rounded-2xl border border-[#D8E2EA] bg-[#EDF5F9] p-5 sm:p-7">
+        <h2 className="text-2xl font-black">Verizon Fios：18 项涨价排查</h2>
+        <p className="mt-3 leading-7">这是一份按账单项目组织的排查清单，不是所有客户都必然适用的收费。按顺序检查最近两期账单、当时订单、优惠条款和运营商通知；识别月费与一次性费用。</p>
+        <ol className="mt-4 grid list-decimal gap-x-8 gap-y-2 pl-5 leading-7 md:grid-cols-2">
+          {["促销优惠到期","旧套餐合同优惠期限结束","价格保证条件或期限变化","AutoPay 折扣取消","自动付款方式不符合条件","Paper-free Billing 状态变化","旧 Mobile + Home 优惠失效","改 Fios 服务后失去原优惠","升级或调整网速档位","旧套餐路由器租赁费用","新增 WiFi 设备或附加覆盖服务","Fios TV、机顶盒和 DVR 费用","广播电视及区域体育相关费用","新安装激活或按比例计费","逾期及恢复服务费","上门维修或服务变更费","旧合约适用的提前终止费","取消或换设备后未归还设备费用"].map((item) => <li key={item}>{item}</li>)}
+        </ol>
+        <p className="mt-4 text-sm leading-7 text-[#526170]">特别注意：2026 年新旧 Mobile + Home 优惠及套餐变更后的资格须按 Verizon 官方通知核对；也不要将 Fios 与 Verizon 5G Home 混为一谈。账户最终金额、争议与退款资格以运营商核实为准。</p>
+        <Link href="/bill-optimization" className="mt-4 inline-block font-bold text-[#164B78] underline">← 返回运营商涨价总入口</Link>
+      </section>
           {/* 三个出口 */}
           <section className="mt-4 grid gap-4 md:grid-cols-3">
             <DecisionCard
@@ -408,7 +423,7 @@ export default function PriceHikeClient() {
         </section>
 
           <p className="mt-12 text-center text-xs leading-5 text-[#526170]">
-            最后更新：2026 年 11 月 12 日（美西时间）｜价格、资格、优惠及账户结果可能随运营商政策变化，请以当前账户与官方规则为准。
+            最后更新：2026 年 11 月 29 日（美西时间）｜价格、资格、优惠及账户结果可能随运营商政策变化，请以当前账户与官方规则为准。
           </p>
         </div>
       </main>
