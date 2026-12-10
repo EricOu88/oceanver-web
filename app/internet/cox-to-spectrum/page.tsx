@@ -11,6 +11,7 @@ export const metadata: Metadata = {
 }
 
 const sections = [
+  { id: 'cox-account-support', title: 'Cox 老客户查账单、报修或退设备，怎么找中文协助？', body: '如果你对 Cox 旧账单、网络故障或设备退还流程有疑问，可以联系鸿达电讯中文客服。我们可以帮你梳理账单费用、整理故障情况，并列出退设备前需要核实的事项。' },
   { id: 'notice', title: '收到转换通知，第一步做什么？', body: '先核对通知是否来自运营商，并确认自己地址和账户的具体转换日期、原有服务是否继续、是否需要主动操作。不要仅凭新闻报道取消原账户，也不要通过陌生短信链接输入密码或付款资料。' },
   { id: 'bill', title: '转换后账单涨价怎么办？', body: '准备转换前后两期完整账单，逐项比较基础月费、促销折扣、设备费、附加服务和一次性费用。询问运营商原优惠是否继续、调整何时生效、未来正常月费是多少。若出现重复收费，要求核对两个账户的计费周期和付款记录。' },
   { id: 'account', title: '原 Cox 账户、自动付款和余额怎么处理？', body: '根据正式账户通知确认是否需要注册新的账户、更新付款方式或重新设置 AutoPay。先查清旧账户余额及最后一期账单，保留付款凭证。不要在未核实扣款安排前重复付款或关闭原账户。' },
@@ -67,7 +68,7 @@ export default function CoxToSpectrumPage() {
           </div>
         </section>
         <nav aria-label="本文目录" className="my-7 rounded-2xl bg-[#EDF5F9] p-5">
-          <h2 className="text-lg font-bold">六个常见问题</h2>
+          <h2 className="text-lg font-bold">常见问题</h2>
           <ol className="mt-3 list-decimal space-y-2 pl-6">
             {sections.map(s => <li key={s.id}><a href={'#' + s.id} className="text-[#164B78] underline">{s.title}</a></li>)}
           </ol>
