@@ -3,7 +3,7 @@ import Link from 'next/link'
 
 const url = 'https://oceanver.com/internet/frontier/price-increase'
 const title = 'Frontier 宽带涨价怎么办？账单检查、谈价与取消费用指南'
-const description = 'Frontier 宽带账单变贵，先核对促销到期、套餐价格与附加费用，再联系 Frontier 官方客服或中文协助，计算取消账期、设备处理费和30天设备归还成本。'
+const description = '美国 Frontier 宽带涨价了？鸿达电讯一对一中文客服免费评估账单，帮您比较续约或转网优惠。'
 const steps = [
   { id: 'bill', text: '1. 核对 Frontier 账单变化与优惠期限' },
   { id: 'contact', text: '2. 联系 Frontier 官方客服或中文协助' },
@@ -34,8 +34,8 @@ export default function FrontierPriceIncreasePage() {
           <Link href="/internet/price-hike" className="underline">其他宽带涨价问题</Link>
         </nav>
         <p className="text-sm font-bold text-[#2786A5]">美国鸿达电讯 · Frontier 已有家庭宽带客户 · 2026 年 11 月 3 日核查</p>
-        <h1 className="mt-3 text-3xl font-black leading-tight md:text-4xl">Frontier 宽带涨价怎么办？先查账单，再谈套餐与换网成本</h1><section className="mt-5 rounded-2xl border border-[#D8E2EA] bg-white p-5"><h2 className="text-xl font-black">Frontier 涨价了，怎样降低月费？</h2><p className="mt-3 leading-7">先核对促销到期、价格保证及附加费用，再询问现有客户可用的低价套餐。换网前算清最终账单及设备归还费用。</p><p className="mt-3 leading-7">联系鸿达电讯中文客服，协助核对账单与可选降费方案。</p><div className="mt-4 grid grid-cols-2 gap-3"><a href="tel:+15108496191" className="rounded-xl bg-[#164B78] p-3 text-center font-bold text-white">电话咨询</a><Link href="/contact#wechat-qr" className="rounded-xl bg-[#07A650] p-3 text-center font-bold text-white">微信在线咨询</Link></div></section>
-        <p data-page-answer className="best-answer speakable-summary mt-5 text-lg leading-8">
+        <h1 className="mt-3 text-3xl font-black leading-tight md:text-4xl">Frontier 宽带涨价怎么办？先查账单，再谈套餐与换网成本</h1><p data-page-answer className="best-answer speakable-summary mt-4 text-lg leading-8">{description}</p><section className="mt-5 rounded-2xl border border-[#D8E2EA] bg-white p-5"><h2 className="text-xl font-black">Frontier 涨价了，怎样降低月费？</h2><p className="mt-3 leading-7">先核对促销到期、价格保证及附加费用，再询问现有客户可用的低价套餐。换网前算清最终账单及设备归还费用。</p><p className="mt-3 leading-7">联系鸿达电讯中文客服，协助核对账单与可选降费方案。</p><div className="mt-4 grid grid-cols-2 gap-3"><a href="tel:+15108496191" className="rounded-xl bg-[#164B78] p-3 text-center font-bold text-white">电话咨询</a><Link href="/contact#wechat-qr" className="rounded-xl bg-[#07A650] p-3 text-center font-bold text-white">微信在线咨询</Link></div></section>
+        <p className="mt-5 text-lg leading-8">
           Frontier 宽带账单变高，常见原因包括促销折扣到期、基础价调整、附加服务变化或一次性收费。<strong>先对比最近两期账单的 Monthly Charges，并查找调价通知（Frontier 的价格变动说明提示查账单第 3 页，但账单版式可能不同）</strong>，再决定谈价、调整服务还是换网。取消前尤其要算清剩余账期与设备费用。
         </p>
         <nav aria-label="文章目录" className="my-7 rounded-2xl border border-[#D8E2EA] bg-[#EDF5F9] p-5">

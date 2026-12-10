@@ -22,10 +22,10 @@ export const xfinityFAQContent: Record<string, XfinityFAQContent> = {
   'xfinity-bill-sudden-increase': {
     question: 'Xfinity 账单为什么突然变贵？',
     slug: 'xfinity-bill-sudden-increase',
-    summary: 'Xfinity 账单上涨可能来自 Promotion/Credit、基础月费、AutoPay、设备费、附加服务或一次性费用变化；应逐项比较账单，不能只看总额。',
+    summary: 'Xfinity 账单突然涨价？鸿达电讯一对一中文客服免费评估账单，帮您查原因、比较降费方案。Xfinity 账单上涨可能来自 Promotion/Credit、基础月费、AutoPay、设备费、附加服务或一次性费用变化；应逐项比较账单，不能只看总额。',
     seo: {
       title: 'Xfinity 账单为什么突然变贵？先检查哪些费用变化',
-      description: 'Xfinity 账单突然变贵时，先比较最近 2–3 期账单中的同一收费项目，检查优惠抵扣、基础月费、AutoPay、设备及一次性费用变化。',
+      description: 'Xfinity 账单突然涨价？鸿达电讯一对一中文客服免费评估账单，帮您查原因、比较降费方案。',
     },
     content: {
       whyCommon: '先看费用变化发生在哪个账期：优惠结束或基础月费调整可能持续影响后续账单；按比例收费或一次性项目则未必持续。',

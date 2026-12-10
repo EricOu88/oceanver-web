@@ -2,14 +2,14 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 
 const url = 'https://oceanver.com/internet/spectrum/bill-increase-20'
-const title = 'Spectrum 账单为什么比上个月多了 $20？逐项检查收费明细｜Oceanver'
-const description = 'Spectrum 宽带账单突然多了 20 美元？对照两期账单检查 Internet 基础月费、Promotion、AutoPay、WiFi 设备、附加服务与一次性收费，区分长期涨价和单月变化。'
+const title = 'Spectrum 账单为什么比上个月多了 $20？逐项检查收费明细｜美国鸿达电讯'
+const description = 'Spectrum 宽带每月多付 $20？鸿达电讯一对一中文客服免费评估账单，帮您查原因、找优惠。'
 
 export const metadata: Metadata = {
   title: { absolute: title },
   description,
   alternates: { canonical: url },
-  openGraph: { title, description, url, siteName: 'Oceanver', locale: 'zh_CN', type: 'article' },
+  openGraph: { title, description, url, siteName: '美国鸿达电讯', locale: 'zh_CN', type: 'article' },
 }
 
 const checks = [
@@ -60,9 +60,9 @@ export default function SpectrumBillTwentyPage() {
         </nav>
         <header>
           <p className="text-sm font-bold text-[#2786A5]">Spectrum 账单诊断 · 已在使用的客户</p>
-          <h1 className="mt-3 text-3xl font-black tracking-tight md:text-4xl">Spectrum 账单为什么比上个月多了 $20？逐项检查收费明细</h1>
+          <h1 className="mt-3 text-3xl font-black tracking-tight md:text-4xl">Spectrum 账单为什么比上个月多了 $20？逐项检查收费明细</h1><p data-page-answer className="best-answer speakable-summary mt-4 leading-8">{description}</p>
           <p className="mt-4 leading-8 text-[#526170]">
-            这多出的 $20 不一定是 Spectrum 把套餐价格提高了 $20。原有折扣到期、自动付款优惠变化、Wi-Fi 设备费、
+            若每月持续多付 $20，一年就是 $240。这多出的 $20 不一定是 Spectrum 把套餐价格提高了 $20。原有折扣到期、自动付款优惠变化、Wi-Fi 设备费、
             附加服务或一次性收费，都可能改变本期应付金额。先拿出最近两期完整账单，找到发生变化的具体行项目。
           </p>
           <div className="mt-5 rounded-2xl border border-[#D8E2EA] bg-[#EDF5F9] p-5">

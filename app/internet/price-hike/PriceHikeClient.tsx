@@ -76,17 +76,6 @@ export default function PriceHikeClient() {
           </Link>
           </nav>
 
-      <section id="verizon-fios" className="mx-auto my-8 max-w-5xl scroll-mt-24 rounded-2xl border border-[#D8E2EA] bg-[#EDF5F9] p-5 sm:p-7">
-        <h2 className="text-2xl font-black">Verizon Fios 涨价怎么办？18 项账单排查</h2><p className="mt-3 leading-7">先核对价格保证期限、AutoPay 与无纸账单折扣、Mobile + Home 优惠和路由器费用，再询问现有客户可用方案。</p><p className="mt-3 font-bold">鸿达电讯中文客服</p><div className="mt-4 grid grid-cols-2 gap-3"><a href="tel:+15108496191" className="rounded-xl bg-[#164B78] p-3 text-center font-bold text-white">电话咨询</a><Link href="/contact#wechat-qr" className="rounded-xl bg-[#07A650] px-4 py-3 text-center font-bold text-white">微信在线咨询</Link></div>
-        <p className="mt-3 leading-7">这是一份按账单项目组织的排查清单，不是所有客户都必然适用的收费。按顺序检查最近两期账单、当时订单、优惠条款和运营商通知；识别月费与一次性费用。</p>
-        <ol className="mt-4 grid list-decimal gap-x-8 gap-y-2 pl-5 leading-7 md:grid-cols-2">
-          {["促销优惠到期","旧套餐合同优惠期限结束","价格保证条件或期限变化","AutoPay 折扣取消","自动付款方式不符合条件","Paper-free Billing 状态变化","旧 Mobile + Home 优惠失效","改 Fios 服务后失去原优惠","升级或调整网速档位","旧套餐路由器租赁费用","新增 WiFi 设备或附加覆盖服务","Fios TV、机顶盒和 DVR 费用","广播电视及区域体育相关费用","新安装激活或按比例计费","逾期及恢复服务费","上门维修或服务变更费","旧合约适用的提前终止费","取消或换设备后未归还设备费用"].map((item) => <li key={item}>{item}</li>)}
-        </ol>
-        <p className="mt-4 text-sm leading-7 text-[#526170]">特别注意：2026 年新旧 Mobile + Home 优惠及套餐变更后的资格须按 Verizon 官方通知核对；也不要将 Fios 与 Verizon 5G Home 混为一谈。账户最终金额、争议与退款资格以运营商核实为准。</p>
-        <Link href="/bill-optimization" className="mt-4 inline-block font-bold text-[#164B78] underline">← 返回运营商涨价总入口</Link>
-      </section>
-
-<Link href="/internet/diagnosis#return-verizon" className="mt-4 block rounded-xl border border-[#D5E5EC] bg-white p-4 font-bold text-[#164B78]">查看Verizon Fios设备退还教程 →</Link>
           {/* HERO */}
           <section className="mx-auto mt-4 max-w-4xl text-center">
             <p className="text-sm font-bold tracking-wide text-[#2786A5]">
@@ -97,7 +86,7 @@ export default function PriceHikeClient() {
               现有宽带账单涨价，先确认哪一项变化
             </h1>
             <p data-page-answer className="best-answer speakable-summary mt-5 text-left leading-7 text-[#526170]">
-              宽带账单变贵，可能来自优惠到期、基础月费调整、AutoPay 折扣变化、设备或附加服务收费、一次性费用，以及套餐、速度档位或组合服务变化。先找出变化项目、金额和生效账期，再向运营商确认该费用是否会持续收取。
+              美国宽带涨价了？鸿达电讯一对一中文客服免费评估账单，帮您匹配续约或转网优惠。宽带账单变贵，可能来自优惠到期、基础月费调整、AutoPay 折扣变化、设备或附加服务收费、一次性费用，以及套餐、速度档位或组合服务变化。先找出变化项目、金额和生效账期，再向运营商确认该费用是否会持续收取。
             </p>
             <div className="mt-6 grid gap-4 text-left md:grid-cols-2" aria-label="选择账单检查方式">
               <section aria-labelledby="self-check-heading" className="flex flex-col rounded-2xl border border-[#D5E5EC] bg-[#F4F8FA] p-5 sm:p-6">
@@ -119,6 +108,18 @@ export default function PriceHikeClient() {
             <p className="mt-4 text-sm leading-7 text-[#526170]">适合已经使用美国宽带、发现账单总额增加、月费变贵或折扣消失的用户。</p>
 
           </section>
+      <section id="verizon-fios" className="mx-auto my-8 max-w-5xl scroll-mt-24 rounded-2xl border border-[#D8E2EA] bg-[#EDF5F9] p-5 sm:p-7">
+        <h2 className="text-2xl font-black">Verizon Fios 涨价怎么办？18 项账单排查</h2><p className="mt-3 leading-7">美国 Verizon Fios 宽带涨价了？鸿达电讯一对一中文客服免费评估账单，帮您比较降费方案。先核对价格保证期限、AutoPay 与无纸账单折扣、Mobile + Home 优惠和路由器费用，再询问现有客户可用方案。</p><p className="mt-3 font-bold">鸿达电讯中文客服</p><div className="mt-4 grid grid-cols-2 gap-3"><a href="tel:+15108496191" className="rounded-xl bg-[#164B78] p-3 text-center font-bold text-white">电话咨询</a><Link href="/contact#wechat-qr" className="rounded-xl bg-[#07A650] px-4 py-3 text-center font-bold text-white">微信在线咨询</Link></div>
+        <p className="mt-3 leading-7">这是一份按账单项目组织的排查清单，不是所有客户都必然适用的收费。按顺序检查最近两期账单、当时订单、优惠条款和运营商通知；识别月费与一次性费用。</p>
+        <ol className="mt-4 grid list-decimal gap-x-8 gap-y-2 pl-5 leading-7 md:grid-cols-2">
+          {["促销优惠到期","旧套餐合同优惠期限结束","价格保证条件或期限变化","AutoPay 折扣取消","自动付款方式不符合条件","Paper-free Billing 状态变化","旧 Mobile + Home 优惠失效","改 Fios 服务后失去原优惠","升级或调整网速档位","旧套餐路由器租赁费用","新增 WiFi 设备或附加覆盖服务","Fios TV、机顶盒和 DVR 费用","广播电视及区域体育相关费用","新安装激活或按比例计费","逾期及恢复服务费","上门维修或服务变更费","旧合约适用的提前终止费","取消或换设备后未归还设备费用"].map((item) => <li key={item}>{item}</li>)}
+        </ol>
+        <p className="mt-4 text-sm leading-7 text-[#526170]">特别注意：2026 年新旧 Mobile + Home 优惠及套餐变更后的资格须按 Verizon 官方通知核对；也不要将 Fios 与 Verizon 5G Home 混为一谈。账户最终金额、争议与退款资格以运营商核实为准。</p>
+        <Link href="/bill-optimization" className="mt-4 inline-block font-bold text-[#164B78] underline">← 返回运营商涨价总入口</Link>
+      </section>
+
+<Link href="/internet/diagnosis#return-verizon" className="mt-4 block rounded-xl border border-[#D5E5EC] bg-white p-4 font-bold text-[#164B78]">查看Verizon Fios设备退还教程 →</Link>
+
 
           {/* 涨价原因 */}
           <section id="bill-self-check" tabIndex={-1} aria-labelledby="bill-self-check-heading" className="mt-4 scroll-mt-24">

@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 
 const title = 'Cox 转 Spectrum：取消流量限制、降低宽带月费'
-const description = 'Cox 老客户的流量上限不会因合并自动取消。了解 Spectrum 新套餐无限流量优势、超额收费及账单降费机会，美国鸿达电讯提供中文咨询。'
+const description = '美国 Cox 宽带涨价了？鸿达电讯一对一中文客服免费评估账单，帮您比较 Spectrum 转换优惠。'
 
 export const metadata: Metadata = {
   title: { absolute: title + '｜美国鸿达电讯' },
@@ -28,7 +28,7 @@ export default function CoxToSpectrumPage() {
           <Link href="/bill-optimization" className="font-semibold text-[#164B78] underline">宽带账单优化</Link>
           <Link href="/internet/spectrum/price-increase" className="font-semibold text-[#164B78] underline">Spectrum 涨价指南</Link>
         </nav>
-        <h1 className="text-3xl font-black leading-tight md:text-4xl">{title}</h1>
+        <h1 className="text-3xl font-black leading-tight md:text-4xl">{title}</h1><p data-page-answer className="best-answer speakable-summary mt-4 text-lg leading-8">{description}</p>
         <p className="mt-5 text-lg leading-8">还在使用 Cox 旧套餐，每月担心流量超额、账单涨价？Spectrum 新宽带套餐没有流量上限，但合并不会自动取消 Cox 旧套餐原有的流量限制。鸿达电讯帮您核对旧账单，比较无限流量新方案和实际月费。</p>
         <section className="mt-6 rounded-2xl border border-[#D8E2EA] bg-[#EDF5F9] p-5">
           <h2 className="text-2xl font-black">Cox 老客户转 Spectrum 的重要优势：无限流量</h2>

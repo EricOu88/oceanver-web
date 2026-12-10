@@ -3,7 +3,7 @@ import Link from 'next/link'
 
 const url = 'https://oceanver.com/internet/spectrum/price-increase'
 const title = 'Spectrum 涨价怎么办？宽带账单涨价原因、Retention 砍价与老客户降费'
-const description = 'Spectrum 宽带账单突然变贵？先核对涨价原因，再选择联系 Spectrum 英文客服或中文客服，调整服务、核查设备收费，并建立每年账单检查习惯。'
+const description = '美国 Spectrum 宽带涨价了？鸿达电讯一对一中文客服免费评估账单，帮您寻找低月费方案。'
 
 export const metadata: Metadata = {
   title: { absolute: title + '｜美国鸿达电讯' },
@@ -42,7 +42,7 @@ export default function SpectrumPriceIncreasePage() {
           <Link href="/internet/price-hike" className="font-semibold text-[#164B78] underline">其他宽带涨价问题</Link>
         </nav>
         <p className="text-sm font-bold text-[#2786A5]">美国鸿达电讯 · Spectrum 现有用户账单指南</p>
-        <h1 className="mt-3 text-3xl font-black leading-tight md:text-4xl">{title}</h1>
+        <h1 className="mt-3 text-3xl font-black leading-tight md:text-4xl">{title}</h1><p data-page-answer className="best-answer speakable-summary mt-4 text-lg leading-8">{description}</p>
         <p className="mt-4 text-sm text-[#526170]">资料核查：2026 年 11 月 3 日 · 适用于美国 Spectrum 已有宽带用户</p>
         <p className="mt-5 text-lg leading-8">
           Spectrum 宽带突然涨价，先别急着取消。按五步处理：<strong>找出涨价项目 → 联系客服谈价 → 调整服务 → 处理设备费用 → 每年复查账单</strong>。

@@ -14,10 +14,10 @@ export default function BillOptimizationClient() {
       <div className="mx-auto max-w-5xl">
         <nav className="text-sm font-semibold"><Link href="/" className="text-[#164B78] underline">← 返回首页</Link></nav>
         <header className="mt-4">
-          <p className="text-sm font-bold text-[#2786A5]">Oceanver · 账单诊断总入口</p>
+          <p className="text-sm font-bold text-[#2786A5]">美国鸿达电讯 · 账单诊断总入口</p>
           <h1 className="mt-2 text-[clamp(1.75rem,3vw,2.25rem)] font-black tracking-tight">手机与宽带账单变贵？先找到涨价原因</h1>
           <p data-page-answer className="best-answer speakable-summary mt-3 max-w-4xl text-base leading-7">
-            账单变贵不一定是运营商统一加价。先比较最近两期账单的基础月费、Promotion / Credit、设备与一次性收费。不同运营商的优惠、设备和取消规则不同，请先选择品牌再按专属清单核对。
+            美国手机或宽带涨价了？鸿达电讯一对一中文客服免费评估账单，帮您比较可用优惠。账单变贵不一定是运营商统一加价。先比较最近两期账单的基础月费、Promotion / Credit、设备与一次性收费。不同运营商的优惠、设备和取消规则不同，请先选择品牌再按专属清单核对。
           </p>
         </header>
         <section className="mt-5 rounded-3xl border border-[#D5E5EC] bg-[#EDF5F9] p-4 sm:p-5" aria-labelledby="provider-heading">

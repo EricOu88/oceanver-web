@@ -3,7 +3,7 @@ import Link from 'next/link'
 
 const url = 'https://oceanver.com/internet/att-fiber/price-increase'
 const title = 'AT&T 宽带涨价怎么办？2026 年加 $5 的适用套餐与省钱方法'
-const description = 'AT&T 宽带账单多了 5 美元？区分 2026 年 8 月、9 月和 12 月的适用套餐，核对 Fiber、Internet Air、传统宽带与账单通知，了解英文客服谈价、中文协助、调整服务及设备归还。'
+const description = '美国 AT&T 宽带涨价了？鸿达电讯一对一中文客服免费评估账单，帮您匹配可用优惠。'
 
 export const metadata: Metadata = {
   title: { absolute: title + '｜美国鸿达电讯' },
@@ -56,8 +56,8 @@ export default function ATTInternetPriceIncreasePage() {
           <Link href="/internet/price-hike" className="underline">其他宽带涨价问题</Link>
         </nav>
         <p className="text-sm font-bold text-[#2786A5]">美国鸿达电讯 · AT&amp;T 已有宽带客户 · 2026 年 11 月 3 日核查</p>
-        <h1 className="mt-3 text-3xl font-black leading-tight md:text-4xl">{title}</h1><section className="mt-5 rounded-2xl border border-[#D8E2EA] bg-white p-5"><h2 className="text-xl font-black">AT&amp;T 涨价了，怎样降低月费？</h2><p className="mt-3 leading-7">先确认是否属于官方调价批次，再核对 AutoPay、无纸账单折扣及现有套餐。每月多付 $5，一年就是 $60。</p><p className="mt-3 leading-7">联系鸿达电讯中文客服，协助核对账单与可选降费方案。</p><div className="mt-4 grid grid-cols-2 gap-3"><a href="tel:+15108496191" className="rounded-xl bg-[#164B78] p-3 text-center font-bold text-white">电话咨询</a><Link href="/contact#wechat-qr" className="rounded-xl bg-[#07A650] p-3 text-center font-bold text-white">微信在线咨询</Link></div></section>
-        <p className="best-answer speakable-summary mt-5 text-lg leading-8" data-page-answer>
+        <h1 className="mt-3 text-3xl font-black leading-tight md:text-4xl">{title}</h1><p data-page-answer className="best-answer speakable-summary mt-4 text-lg leading-8">{description}</p><section className="mt-5 rounded-2xl border border-[#D8E2EA] bg-white p-5"><h2 className="text-xl font-black">AT&amp;T 涨价了，怎样降低月费？</h2><p className="mt-3 leading-7">先确认是否属于官方调价批次，再核对 AutoPay、无纸账单折扣及现有套餐。每月多付 $5，一年就是 $60。</p><p className="mt-3 leading-7">联系鸿达电讯中文客服，协助核对账单与可选降费方案。</p><div className="mt-4 grid grid-cols-2 gap-3"><a href="tel:+15108496191" className="rounded-xl bg-[#164B78] p-3 text-center font-bold text-white">电话咨询</a><Link href="/contact#wechat-qr" className="rounded-xl bg-[#07A650] p-3 text-center font-bold text-white">微信在线咨询</Link></div></section>
+        <p className="mt-5 text-lg leading-8">
           AT&amp;T 宽带账单每月多了 5 美元，先别急着取消。2026 年不同批次的调价，适用套餐和开通日期不同：12 月的新一轮调整不包括当前 Fiber 和 Internet Air，但部分老用户已属于此前的调整范围。先用下表核对，再检查账单与折扣。
         </p>
         <p className="mt-3 text-sm leading-7 text-[#526170]">本文只讨论家庭宽带，不涉及 AT&amp;T 手机线路涨价。需要中文帮助，可联系中文客服协助核对收费项目；账户调整与优惠资格由 AT&amp;T 确认。</p>
