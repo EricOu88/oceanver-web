@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { ClarityPreferences } from '../components/ClarityExperience'
 import CommunityDiscussionByPath from '@/app/components/community/CommunityDiscussionByPath';
 
 export const metadata: Metadata = {
@@ -41,6 +42,10 @@ export default function PrivacyPage() {
           <li>改进服务质量与用户体验</li>
           <li>不出售、不滥用用户信息</li>
         </ul>
+
+        <h2 className="text-xl font-bold">Microsoft Clarity 网站体验分析</h2>
+        <p>此功能默认关闭。经您单独同意后，Microsoft Clarity 可在符合条件的公开首页使用分析 Cookie、热图和经遮蔽的会话回放，帮助我们了解页面使用情况。广告存储始终禁用。带参数的页面、表单及客户资料页面不在采集范围内。您可在此拒绝或撤回；我们也尊重全局隐私控制（GPC）。<a className="underline" href="https://privacy.microsoft.com/privacystatement">Microsoft 隐私声明</a></p>
+        <ClarityPreferences />
 
         <h2 className="text-xl font-bold">联系我们</h2>
         <p>

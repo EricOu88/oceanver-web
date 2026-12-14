@@ -2,6 +2,7 @@
 
 import type { Metadata } from 'next'
 import Script from 'next/script'
+import { ClarityLoader } from './components/ClarityExperience'
 import ContactAnalytics from '@/app/components/ContactAnalytics'
 import SiteHeader from '@/app/components/SiteHeader'
 import './globals.css'
@@ -112,6 +113,7 @@ export default function RootLayout({
 
       <body className="antialiased">
         <ContactAnalytics />
+        <ClarityLoader />
         <SiteHeader />
         {/* ================== 页面主体 ================== */}
         {children}
