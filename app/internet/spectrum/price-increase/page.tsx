@@ -2,8 +2,8 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 
 const url = 'https://oceanver.com/internet/spectrum/price-increase'
-const title = 'Spectrum 涨价怎么办？宽带账单涨价原因、Retention 砍价与老客户降费'
-const description = '美国 Spectrum 宽带涨价了？鸿达电讯一对一中文客服免费评估账单，帮您寻找低月费方案。'
+const title = 'Spectrum 宽带涨价：为什么我的朋友月费比我便宜？'
+const description = '和朋友聊天才发现，自己的 Spectrum 网费贵了不少？先核对促销到期、旧套餐和设备费，再请鸿达电讯中文客服免费评估账单，比较可用降费方案。'
 
 export const metadata: Metadata = {
   title: { absolute: title + '｜美国鸿达电讯' },
