@@ -6,7 +6,7 @@ import { getAllFAQsForSchema } from './xfinity-faq-data'
 import { getCanonicalUrl } from '@/lib/seo-utils'
 
 export const metadata: Metadata = {
-  title: 'Xfinity 常见问题：账单、Wi-Fi、断网、设备与取消｜美国鸿达电讯',
+  title: 'Xfinity 常见问题：账单、Wi-Fi、断网、设备与取消',
   description:
     'Xfinity 宽带问题知识库：账单涨价、Wi-Fi 变慢、断网、设备费用、安装地址、搬家、取消和账户问题。先判断问题来源，再决定下一步怎么处理。',
   alternates: {
