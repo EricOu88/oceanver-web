@@ -18,6 +18,17 @@ import { isPhase2IndexPath, isPhase2IndexingEnabled } from "./lib/indexing-polic
 export function proxy(request: NextRequest) {
   const url = request.nextUrl.clone();
   const { pathname } = url;
+
+  // Community staff access does not authorize access to AI customer data.
+  if (/^\/(?:api\/)?admin\/ai(?:\/|$)/i.test(pathname)) {
+    return new NextResponse(null, {
+      status: 403,
+      headers: {
+        'Cache-Control': 'private, no-store',
+        'X-Robots-Tag': 'noindex, nofollow',
+      },
+    })
+  }
   const hostname = request.headers.get("host") || "";
 
   // 统一 Oceanver 唯一公开主机：旧 www 结果与普通页面均永久转向非 www。
@@ -152,6 +163,7 @@ export function proxy(request: NextRequest) {
 // 匹配所有路径，除了静态文件和 API 路由
 export const config = {
   matcher: [
+    "/api/admin/ai/:path*",
     /*
      * 匹配所有请求路径，除了：
      * - api (API routes)
