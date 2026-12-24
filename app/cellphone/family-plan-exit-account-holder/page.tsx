@@ -1,3 +1,5 @@
+import ApprovedSupportSections from '@/app/components/ApprovedSupportSections';
+import { approvedSupportContent } from '@/app/components/approved-support-content';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import {
@@ -10,10 +12,11 @@ import {
 
 const pageUrl = 'https://oceanver.com/cellphone/family-plan-exit-account-holder';
 
+const approved = approvedSupportContent['family-plan-exit-account-holder']!;
+
 export const metadata: Metadata = {
-  title: '家庭计划成员想退出、户主失联或想保号怎么办？｜Oceanver',
-  description:
-    '家庭计划成员退出、户主失联、保留号码、账单责任转移、无 SSN、异地或离境时，先判断账户角色、号码控制权、设备余额和授权条件，再决定转出、转责任或注销。',
+  title: approved.title,
+  description: approved.description,
   alternates: { canonical: pageUrl },
 };
 
@@ -118,12 +121,10 @@ export default function FamilyPlanExitAccountHolderPage() {
           <p className="mb-4 inline-flex rounded-full bg-[#F4F8FA] px-3 py-1 text-sm font-semibold text-[#246B95]">
             家庭计划退出 / 保号 / 户主权限
           </p>
-          <h1 className="max-w-4xl text-3xl font-black leading-tight tracking-tight sm:text-5xl">
-            想退出家庭计划、户主失联或想保留原号码，先判断什么？
-          </h1>
+          <h1 className="max-w-4xl text-3xl font-black leading-tight tracking-tight sm:text-5xl">{approved.title}</h1>
           <section data-page-answer className="best-answer speakable-summary mt-6 rounded-2xl border border-[#D5E5EC] bg-[#F4F8FA] p-5">
             <h2 className="text-lg font-bold">直接结论</h2>
-            <p className="mt-3 leading-7">先确认户主授权、号码是否保留、设备余额及优惠抵扣。保号转网成功前不要取消旧号码；户主失联时先走运营商官方授权流程。</p>
+            <p className="mt-3 leading-7">{approved.answer}</p>
             <p className="mt-3 text-sm leading-7 text-[#526170]">适合已在家庭计划中、准备退组或遇到户主失联的用户；具体操作须核实账户资格。</p>
             <div className="mt-4 flex flex-wrap gap-4 text-sm font-semibold">
               <Link href="/cellphone/family-plan-guide" className="page-nav-button">还没决定如何调整家庭计划 →</Link>
@@ -131,6 +132,8 @@ export default function FamilyPlanExitAccountHolderPage() {
             </div>
           </section>
         </header>
+
+        <ApprovedSupportSections topic={approved} />
 
         <section className="py-4">
           <h2 className="text-3xl font-black">最常见的 5 种情况</h2>

@@ -1,3 +1,5 @@
+import ApprovedSupportSections from '@/app/components/ApprovedSupportSections';
+import { approvedSupportContent } from '@/app/components/approved-support-content';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import {
@@ -11,10 +13,11 @@ import {
 
 const pageUrl = 'https://oceanver.com/internet/faq/after-cancel-final-bill';
 
+const approved = approvedSupportContent['after-cancel-final-bill']!;
+
 export const metadata: Metadata = {
-  title: '宽带取消以后，怎么确认账户真的结束了？｜Oceanver',
-  description:
-    '宽带取消后，按取消确认、Final Bill、设备归还、AutoPay、未结余额和账户状态逐项检查，避免旧服务继续收费或设备记录未关闭。',
+  title: approved.title,
+  description: approved.description,
   alternates: { canonical: pageUrl },
 };
 
@@ -67,18 +70,15 @@ export default function AfterCancelFinalBillPage() {
           <p className="mb-4 inline-flex rounded-full bg-[#F4F8FA] px-3 py-1 text-sm font-semibold text-[#246B95]">
             取消后账户检查
           </p>
-          <h1 className="max-w-4xl text-3xl font-black leading-tight tracking-tight sm:text-5xl">
-            宽带取消以后，怎么确认账户真的结束了？
-          </h1>
-          <p className="mt-5 max-w-3xl text-base leading-7 text-[#526170] sm:text-lg">
-            “已经打电话取消”不等于所有后续事项都自动结束。真正需要确认的是：
-            服务状态、Final Bill、设备归还、AutoPay 和未结余额是不是都已经闭环。
-          </p>
+          <h1 className="max-w-4xl text-3xl font-black leading-tight tracking-tight sm:text-5xl">{approved.title}</h1>
+          <p className="mt-5 max-w-3xl text-base leading-7 text-[#526170] sm:text-lg">{approved.answer}</p>
                   <div className="mt-4 flex flex-wrap gap-4 text-sm font-semibold">
             <Link href="/bill-optimization" className="text-[#164B78] underline underline-offset-4">核对取消后的最终账单 →</Link>
             <Link href="/contact" className="text-[#164B78] underline underline-offset-4">账户状态需要人工核实 →</Link>
           </div>
         </header>
+
+        <ApprovedSupportSections topic={approved} />
 
         <section className="rounded-2xl border border-[#D5E5EC] bg-[#F4F8FA] p-6 sm:p-8">
           <div className="flex gap-3">

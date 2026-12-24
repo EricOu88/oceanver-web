@@ -1,3 +1,5 @@
+import ApprovedSupportSections from '@/app/components/ApprovedSupportSections';
+import { approvedSupportContent } from '@/app/components/approved-support-content';
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { ArrowLeft, ArrowRight } from 'lucide-react'
@@ -31,6 +33,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { slug } = await params
+  const approved = approvedSupportContent[slug]
   if (retiredSlugRedirects[slug]) return {}
 
   const faq = isPublished(slug) ? attFiberFAQContent[slug] : undefined
@@ -38,12 +41,12 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
   const url = `/internet/att/fiber/faq/${slug}`
   return {
-    title: `${faq.question}｜Oceanver`,
-    description: faq.summary,
+    title: approved?.title ?? `${faq.question}｜Oceanver`,
+    description: approved?.description ?? faq.summary,
     alternates: { canonical: url },
     openGraph: {
-      title: `${faq.question}｜Oceanver`,
-      description: faq.summary,
+      title: approved?.title ?? `${faq.question}｜Oceanver`,
+      description: approved?.description ?? faq.summary,
       url,
       siteName: 'Oceanver',
       locale: 'zh_CN',
@@ -54,6 +57,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
 export default async function ATTFiberFAQDetailPage({ params }: PageProps) {
   const { slug } = await params
+  const approved = approvedSupportContent[slug]
   const redirectTo = retiredSlugRedirects[slug]
   if (redirectTo) permanentRedirect(redirectTo)
 
@@ -77,8 +81,8 @@ export default async function ATTFiberFAQDetailPage({ params }: PageProps) {
     dateModified: lastModified,
     mainEntity: [{
       '@type': 'Question',
-      name: faq.question,
-      acceptedAnswer: { '@type': 'Answer', text: fullAnswer },
+      name: approved?.title ?? faq.question,
+      acceptedAnswer: { '@type': 'Answer', text: approved?.answer ?? fullAnswer },
     }],
   }
 
@@ -102,19 +106,21 @@ export default async function ATTFiberFAQDetailPage({ params }: PageProps) {
 
         <article className="mx-auto max-w-4xl px-5 py-10 md:px-8 md:py-12">
           <h1 className="text-3xl font-black leading-tight text-[#202D3A] md:text-4xl">
-            {faq.question}
+            {approved?.title ?? faq.question}
           </h1>
 
           <div className="mt-6 mb-10 rounded-2xl border border-[#D5E5EC] bg-white p-5 md:p-6">
             <p className="text-xs font-bold tracking-wide text-[#2786A5]">先说结论</p>
             <p className="mt-2 text-base font-semibold leading-7 text-[#202D3A] md:text-lg">
-              {faq.summary}
+              {approved?.answer ?? faq.summary}
             </p>
             <div className="mt-3 flex flex-wrap gap-3 text-sm font-semibold">
               <Link href="/internet/diagnosis" className="page-nav-button">下一步：按问题自查</Link>
               <Link href="/contact" className="page-nav-button">账户费用需核实</Link>
             </div>
           </div>
+
+          {approved && <ApprovedSupportSections topic={approved} />}
 
           <section className="mb-9">
             <h2 className="mb-3 text-xl font-bold text-[#202D3A]">先看可能原因</h2>

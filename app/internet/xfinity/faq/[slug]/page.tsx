@@ -1,3 +1,5 @@
+import ApprovedSupportSections from '@/app/components/ApprovedSupportSections';
+import { approvedSupportContent } from '@/app/components/approved-support-content';
 import type { Metadata } from 'next'
 import type { ReactNode } from 'react'
 import Link from 'next/link'
@@ -56,6 +58,7 @@ export async function generateMetadata({
   params,
 }: XfinityFAQPageProps): Promise<Metadata> {
   const { slug } = await params
+  const approved = approvedSupportContent[slug]
   const faq = isPublishedXfinityFAQ(slug)
     ? xfinityFAQContent[slug]
     : undefined
@@ -67,14 +70,14 @@ export async function generateMetadata({
   }
 
   return {
-    title: faq.seo.title,
-    description: faq.seo.description,
+    title: approved?.title ?? faq.seo.title,
+    description: approved?.description ?? faq.seo.description,
     alternates: {
       canonical: `https://oceanver.com/internet/xfinity/faq/${slug}`,
     },
     openGraph: {
-      title: faq.seo.title,
-      description: faq.seo.description,
+      title: approved?.title ?? faq.seo.title,
+      description: approved?.description ?? faq.seo.description,
       url: `https://oceanver.com/internet/xfinity/faq/${slug}`,
       siteName: 'Oceanver',
       locale: 'zh_CN',
@@ -99,6 +102,7 @@ export default async function XfinityFAQDetailPage({
   params,
 }: XfinityFAQPageProps) {
   const { slug } = await params
+  const approved = approvedSupportContent[slug]
 
   const faq = isPublishedXfinityFAQ(slug)
     ? xfinityFAQContent[slug]
@@ -119,8 +123,8 @@ export default async function XfinityFAQDetailPage({
   return (
     <>
       <FAQPageSchema
-        question={faq.question}
-        answer={fullAnswer}
+        question={approved?.title ?? faq.question}
+        answer={approved?.answer ?? fullAnswer}
       />
 
       <div className="min-h-screen bg-[#FCFDFE]">
@@ -155,7 +159,7 @@ export default async function XfinityFAQDetailPage({
             </p>
 
             <h1 className="mt-3 text-3xl font-black leading-tight tracking-tight text-[#202D3A] md:text-5xl">
-              {faq.question}
+              {approved?.title ?? faq.question}
             </h1>
 
             {faq.summary && (
@@ -164,7 +168,7 @@ export default async function XfinityFAQDetailPage({
                   先说结论
                 </p>
                 <p className="mt-2 text-base font-semibold leading-8 text-[#202D3A] md:text-lg">
-                  {faq.summary}
+                  {approved?.answer ?? faq.summary}
                 </p>
                 <div className="mt-3 flex flex-wrap gap-3 text-sm font-semibold">
                   <Link href="/internet/diagnosis" className="page-nav-button">下一步：按问题自查</Link>
@@ -177,6 +181,8 @@ export default async function XfinityFAQDetailPage({
               最后更新：2026年10月｜价格、资格、优惠及账户结果可能随运营商政策变化，请以当前账户与官方规则为准。
             </p>
           </header>
+
+          {approved && <ApprovedSupportSections topic={approved} />}
 
           {/* 为什么会遇到 */}
           <ContentSection

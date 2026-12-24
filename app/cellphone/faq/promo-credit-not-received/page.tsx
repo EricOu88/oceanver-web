@@ -1,3 +1,5 @@
+import ApprovedSupportSections from '@/app/components/ApprovedSupportSections';
+import { approvedSupportContent } from '@/app/components/approved-support-content';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import {
@@ -12,15 +14,15 @@ import {
 
 const pageUrl = 'https://oceanver.com/cellphone/faq/promo-credit-not-received';
 
+const approved = approvedSupportContent['promo-credit-not-received']!;
+
 export const metadata: Metadata = {
-  title: '手机优惠、Trade-in 或 Bill Credit 还没到账怎么办？｜Oceanver',
-  description:
-    '手机 Trade-in、Bill Credit、转网奖励、AutoPay 折扣或多线优惠没有按预期出现时，先核对订单、设备验收、资格与账单记录，再判断是否需要人工核实。',
+  title: approved.title,
+  description: approved.description,
   alternates: { canonical: pageUrl },
   openGraph: {
-    title: '手机优惠、Trade-in 或 Bill Credit 还没到账怎么办？',
-    description:
-      '先分清是哪一种优惠没出现，再核对订单、设备验收、账户资格和账单记录；网页无法确认后台状态时再进入人工核实。',
+    title: approved.title,
+    description: approved.description,
     url: pageUrl,
     siteName: 'Oceanver',
     locale: 'zh_CN',
@@ -108,18 +110,18 @@ export default function PromoCreditNotReceivedPage() {
           <p className="mb-4 inline-flex rounded-full bg-[#F4F8FA] px-3 py-1 text-sm font-semibold text-[#246B95]">
             手机优惠 / Credit 判断
           </p>
-          <h1 className="max-w-4xl text-3xl font-black leading-tight tracking-tight sm:text-5xl">
-            Trade-in、Bill Credit 或转网奖励还没到账，先查哪一步？
-          </h1>
+          <h1 className="max-w-4xl text-3xl font-black leading-tight tracking-tight sm:text-5xl">{approved.title}</h1>
           <section data-page-answer className="best-answer speakable-summary mt-6 rounded-2xl border border-[#D5E5EC] bg-[#F4F8FA] p-5">
             <h2 className="text-lg font-bold">直接结论</h2>
-            <p className="mt-2 leading-7">先确认没到账的是 Trade-in、每月 Bill Credit、转网奖励还是 AutoPay 折扣，再对照订单、设备验收记录和账单。不同优惠到账条件与时间不同，不能按广告金额推断实际资格。</p>
+            <p className="mt-2 leading-7">{approved.answer}</p>
             <div className="mt-4 flex flex-wrap gap-4 text-sm font-semibold">
               <Link href="/cellphone/price-hike" className="page-nav-button">账单整体变贵，继续核对 →</Link>
               <Link href="/contact" className="page-nav-button">需要核实实际账户 →</Link>
             </div>
           </section>
         </header>
+
+        <ApprovedSupportSections topic={approved} />
 
         <section className="py-4">
           <h2 className="text-3xl font-black">常见的 5 类优惠</h2>
